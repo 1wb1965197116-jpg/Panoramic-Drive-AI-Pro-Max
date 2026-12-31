@@ -447,3 +447,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ### Route, weather and voice distance consistency
 - Calculated route summaries, saved-route history, weather reports and weather alert text now follow the selected miles/feet or kilometres/metres preference.
 - Forecast visibility uses the same distance formatter. Spoken turn-distance prompts and the no-upcoming-interchange distance also follow the selected unit preference.
+
+
+### Selected units across route summaries and guidance
+- Calculated route summaries and saved-route history use the selected distance units.
+- Weather cards, route-weather alert summaries and forecast visibility use the selected units as well.
+- Spoken turn-distance prompts and the fallback distance for the next mapped interchange also follow the unit toggle.
