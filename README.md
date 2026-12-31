@@ -294,3 +294,12 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The forecast legend row is hidden when the active provider response contains no nowcast frames. In that case, the frame note explicitly says **Observed only**; this prevents the RainViewer past-radar fallback from appearing to offer a forecast.
 
 - The map legend can be collapsed to a small status strip or expanded to show the observed/forecast key and selected frame time. Its open/collapsed choice is saved locally on the device, and the legend can be collapsed to leave more of the map visible.
+
+
+## Official weather-alert lifecycle and change handling
+- Weather-alert records retain the NWS alert identifier, severity, event, effective/onset time, end/expiry time, message type, urgency and certainty where supplied.
+- Alerts with a reported end or expiry time already in the past are filtered from the displayed hazard list.
+- The hazard cards show official end/expiry and effective times when available. An alert that changes severity or event can trigger a fresh voice announcement because its announcement signature changes.
+- After every sampled NWS point responds successfully, announcement cooldown entries for weather alerts no longer returned by the active feed are cleared. If the same official alert later becomes active again, it can be announced again.
+- If an NWS request fails, the app does not treat the missing response as proof that an alert was cleared. Existing severe map-banner information is retained during partial failures unless a current severe result is available.
+- NWS results are point-based samples along the route, not continuous coverage of every road. Updates depend on the next successful check; this does not replace official alerts, road signs or emergency instructions.
