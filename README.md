@@ -424,3 +424,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Compass readings are now treated as fresh for 10 seconds after the last valid absolute/device compass event. If readings stop arriving, the 3-D camera and vehicle marker fall back to GPS course or the last known course instead of trusting an indefinitely old compass value.
 - The compass status is marked active only after a valid heading reading is received. This helps distinguish a granted sensor permission from an actually delivering compass sensor.
 - Browser sensor delivery can pause in the background or vary by device; keep the app visible and verify directions safely.
+
+
+### Low-speed GPS course stability
+- GPS course is now used as a heading fallback only when the GPS reports movement of at least 3 mph, location accuracy is 50 metres or better, and the fix is no more than 10 seconds old.
+- At very low speed, while stopped, or with a weak/stale fix, the vehicle marker keeps its last usable heading rather than following unstable GPS course values. A fresh device compass reading still takes priority.
+- This reduces visual heading jumps at stoplights and parking areas; it does not improve GPS accuracy or provide certified navigation guidance.
