@@ -347,3 +347,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The Traffic settings include a **Test TomTom Traffic Flow key** action. Saving a key also attempts this check automatically when a usable GPS fix or route start is available.
 - A successful check confirms the key can retrieve Flow Segment Data at the current road location and displays current/free-flow speed in MPH. HTTP 403 indicates the key is not authorized for Traffic Flow; HTTP 429 indicates a request limit.
 - This check does **not** prove that Routing API or Traffic Incidents API access is enabled. Use the existing route-comparison and incident-check actions to test those services separately. The key remains stored locally in this browser and is never included in GitHub source.
+
+
+## API Key Manager
+- The Traffic settings now include an **API Key Manager** with up to ten locally stored provider-key slots. Each entry has a provider and editable label, is masked to show only its final four characters, and can be removed.
+- The existing TomTom traffic key is automatically imported into the manager as **TomTom primary** on the device when no TomTom entry exists. Adding a TomTom key in the manager also activates it for the existing Traffic Flow, traffic-aware Routing, and Incident features and starts the Traffic Flow test.
+- Removing the active TomTom entry also clears the app's active TomTom key on that device. Other provider keys are stored for future integrations only; they are not represented as connected or functional until their feature integration is built and tested.
+- The manager stores keys in browser localStorage on the current device. This is convenient but is **not a secure secrets vault**; use restricted client keys only, do not store privileged server credentials, and do not expect keys to sync to another browser or device.
