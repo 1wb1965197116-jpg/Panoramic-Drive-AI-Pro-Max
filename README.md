@@ -310,3 +310,11 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - When voice hazard announcements are enabled, the app can announce staged proximity warnings at approximately **1 mile**, **½ mile** and **¼ mile** as the vehicle approaches a reported hazard.
 - Each stage is announced once per report during the current browser session; a later stage can still be announced as the vehicle gets closer. The shortest-distance stage receives a higher speech priority.
 - Distances are estimates based on the route sample point and route progress, not exact boundaries of a weather-alert polygon or a verified roadwork location. GPS route matching and report coverage can be imperfect. Keep watching the road and follow official signs; do not rely on these warnings as a safety guarantee.
+
+
+## Route-specific hazard matching
+- When an NWS alert includes polygon geometry, the app checks the planned route line against that polygon and omits the alert from route hazard results when the sampled route does not intersect it. The displayed distance is based on the first matching route point still ahead of the vehicle, when available.
+- Mapped roadwork/restriction ways are requested around the upcoming route sample, then their returned map centers are checked against the route. The app only lists these results when the mapped center is within approximately **125 metres** of the planned route and is not substantially behind the vehicle.
+- Roadwork distance is estimated along the route to the nearest mapped center; the card also shows the center's lateral distance from the route. This reduces nearby-but-off-route noise, but a way's center is not its full geometry: a long roadwork way that crosses the route may be missed, and a nearby parallel road may still be close.
+- Weather polygon matching samples the route's available geometry points, so very small intersections between sparse route points can be missed. Alerts without usable polygon geometry remain point-sampled and are labelled accordingly.
+- These are best-effort filters over public NWS and OpenStreetMap data, not a verified live road-closure database or a guarantee that a route is clear.
