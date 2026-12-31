@@ -87,3 +87,10 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Weak or stale fixes are not accepted as a route origin and do not move the map camera. The app waits for a fresh fix with reported accuracy of 100 m or better before calculating a route.
 - The location marker and accuracy circle visualize the position and device-reported uncertainty. These are phone/browser estimates, not calibration performed by the app.
 - On iPhone, verify Settings > Privacy & Security > Location Services is on, then Safari Websites location permission is set to While Using and Precise Location is enabled. For best results, test outdoors with the page open. iOS does not expose a software control that can recalibrate the phone's GPS receiver.
+
+
+## 60-mile nearby place search
+- The main search now accepts a place/business phrase, such as "ShopRite", and searches within a 60-mile radius of the search center.
+- The optional "Near location or coordinates" field accepts a place/address or decimal latitude, longitude pair. If blank, the app uses a fresh usable GPS fix; otherwise it defaults to the Jackson, New Jersey area.
+- Search results outside the 60-mile radius are removed and remaining results are sorted from nearest to farthest, with distance shown in miles.
+- The search uses OpenStreetMap Nominatim and is subject to its coverage, result limits, availability and usage policy. It cannot guarantee every branch in the radius will be returned.
