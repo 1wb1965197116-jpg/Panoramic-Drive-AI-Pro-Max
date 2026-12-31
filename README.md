@@ -1,3 +1,6 @@
+## Route progress distance units
+- Live route progress labels now explicitly show miles travelled and miles remaining, matching the app's mile-based distance formatting.
+
 # Panoramic Drive AI Pro Max
 
 ## Free preview
