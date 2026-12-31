@@ -48,3 +48,10 @@ Real imagery and AI integrations may require provider accounts, API keys, usage 
 
 ## Safety
 Do not operate or interact with the app while driving. Set destinations and permissions while parked.
+
+
+## Interface layout
+- Full-screen OpenStreetMap view occupies the main screen.
+- Destination search is a floating input window over the map.
+- GPS, route planning, intermediate stops, route discovery, trip folders, saved trips, favorites, parked-car location, recent destinations, route history, quick places, and system status are contained in a slide-out sidebar.
+- Open the sidebar with the menu icon; close it with the close icon, by tapping the shaded area, or by pressing Escape.
