@@ -71,3 +71,11 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Adding another destination moves the current selection into the ordered intermediate-stop list and clears the search box for the next destination. Up to three intermediate stops are supported in this preview.
 - During an active route, GPS fixes with reasonable reported accuracy are compared with the route line. Several consecutive fixes more than approximately 110 metres from the route trigger a recalculation from the current GPS position while retaining the configured stops and final destination.
 - Automatic recalculation is throttled to avoid repeated public routing requests. It depends on GPS accuracy and the availability of the public OSRM routing service; it is not guaranteed turn detection or production-grade navigation.
+
+
+## GPS accuracy and nearby search improvements
+- The map now opens centered on the Jackson, New Jersey area until the phone supplies a live GPS fix.
+- Place searches use the live GPS coordinates when available; otherwise they use the Jackson-area map center as a search-ranking reference. Results returned by OpenStreetMap are ranked by proximity to that reference, reducing unrelated distant chain-store matches.
+- GPS requests use high accuracy and do not accept a cached location as the initial fix. The app displays the reported accuracy and draws an approximate accuracy circle around the GPS marker.
+- The map only automatically follows a GPS fix when the browser reports accuracy of 100 metres or better. Weaker fixes remain visible but are labelled as weak; the app suggests moving near a window or outdoors.
+- The displayed accuracy is the device/browser's estimate, not a guarantee of the phone's true position. The user must grant location permission and tap Start GPS or Locate me. Search ranking is a proximity preference, not a strict geographic boundary, so searches for distant destinations remain possible.
