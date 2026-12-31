@@ -111,3 +111,10 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - After a route is calculated and a reliable GPS fix is available, a 360° Street View shortcut appears on the main map.
 - The shortcut opens Google Maps' panorama viewer at the phone's current coordinates. Google displays a panorama only where imagery coverage exists; it may choose the nearest available panorama rather than the exact GPS point.
 - This free shortcut opens the panorama in Google Maps or the browser; it does not embed a live 360° viewer inside the app. An in-app Google Street View embed requires a Google Maps Embed API key. Google's Embed API currently requires a valid key, even though its requests are offered at no charge.
+
+
+## In-app 360° Street View panel
+- The 360° button now opens an in-app panorama panel over the map instead of immediately leaving the app.
+- The panel attempts to load Google's Street View embed endpoint at the current GPS coordinates and includes an **Open in Google Maps** fallback.
+- Google may block embedded viewing in some browsers or return no panorama when imagery is unavailable. If the iframe is blank or blocked, use the external Google Maps button. This is a best-effort public embed URL, not a guaranteed supported API integration.
+- This does not provide continuous 360° imagery while driving; it opens a panorama at the phone's current position when the user taps the button. Do not interact with the panorama while driving.
