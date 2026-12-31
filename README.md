@@ -373,3 +373,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ### API Key Manager visibility and app refresh
 - The API Key Manager is a separate top-level sidebar card, directly before the Live Traffic & Congestion card. It is not nested inside the traffic card.
 - The service-worker shell cache version is incremented when the app shell changes so previously cached HTML is replaced on activation. If an older app view remains open, close and reopen the app or refresh the page once while online.
+
+
+### Manual map movement and GPS follow
+- Dragging the 2-D or 3-D map now pauses GPS camera-follow so the map can be explored without being pulled back to the vehicle position.
+- The Follow car control changes to Following car when enabled and resumes centering the 3-D camera on fresh GPS updates. The vehicle marker continues to update while camera-follow is paused.
+- GPS camera-follow runs only while the 3-D view is active; the 2-D map remains independently controlled.
+- This is a browser GPS/map preview, not safety-certified turn-by-turn navigation.
