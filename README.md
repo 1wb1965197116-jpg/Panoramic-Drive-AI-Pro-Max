@@ -1,3 +1,7 @@
+## GPS reading freshness safeguards
+- The app ignores GPS readings with missing/invalid timestamps, readings more than 5 seconds in the future, readings older than 30 seconds, and readings older than the last accepted fix. This prevents an expired or out-of-order browser location callback from moving the car marker or overwriting a newer position.
+- Ignored readings do not update route progress, speed-limit checks, traffic checks, or voice guidance. The app waits for a newer phone GPS fix when no usable fix remains.
+
 ## Route progress distance units
 - Live route progress labels now explicitly show miles travelled and miles remaining, matching the app's mile-based distance formatting.
 
