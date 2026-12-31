@@ -11,6 +11,9 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Browser GPS tracking (requires HTTPS and location permission), with a live location marker and reported accuracy
 - GPS follow mode toggle, one-tap recenter control and device-compass heading indicator (device/browser support and permission required)
 - Full-screen interactive OpenStreetMap map on the main screen, with destination search overlay
+- Separate 3-D driving map using the OpenFreeMap Liberty vector style, with 3-D building extrusions where mapped building-height data is available
+- Separate 2-D OpenStreetMap view remains available; switch between 2-D and 3-D without losing the planned route
+- Adjustable 3-D camera pitch, GPS-following vehicle marker and route overlay
 - Main map displays the calculated driving route, current GPS marker, destination and numbered stop markers
 - Driving route preview with distance and estimated duration
 - Up to 3 intermediate stops, with reorder and remove controls
@@ -35,6 +38,7 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Geocoding uses the public Nominatim service.
 - Road routing uses the public OSRM demo service.
 - Route stop discovery uses the public Overpass API and OpenStreetMap data. Results are filtered to places within roughly 1.8 km of the route corridor; data may be incomplete and public services can be rate-limited or unavailable.
+- The 3-D view loads OpenFreeMap Liberty vector tiles and building data over the internet; coverage and building heights depend on OpenStreetMap data. It is not photorealistic 3-D, and map tiles are not included in the app-shell offline cache.
 - Distance-to-route matching is approximate. Confirm every suggested place and its access before traveling.
 - The cached app shell does not cache third-party map tiles, route data or place-search results and does not provide offline navigation.
 
