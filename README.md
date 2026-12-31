@@ -276,3 +276,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Weather pins show the forecast category icon; tapping a pin opens its forecast category, description, temperature and rain probability.
 - Markers are refreshed with the route forecast and cleared when there is no active route. They are also rebuilt after the 3-D map style changes.
 - Forecast markers represent hourly forecast samples at estimated arrival times, not live road-surface observations or exact storm boundaries. Forecast coverage and timing are approximate.
+
+## Adjustable precipitation radar overlay
+- The radar overlay is displayed on both the 2-D Leaflet map and 3-D MapLibre map when enabled, using the selected observed or available nowcast frame.
+- A radar opacity slider adjusts the overlay from 15% to 90% so roads, route lines and map labels remain easier to see. The chosen opacity is saved locally on the device.
+- The overlay is restored after 3-D map style changes. Radar imagery availability, forecast-frame availability, update timing and zoom coverage depend on the public radar provider.
+- Radar pixels show estimated precipitation intensity, not exact precipitation at the road surface and not a confirmed road hazard. Check official weather alerts and current conditions.
