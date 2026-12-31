@@ -282,3 +282,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - A radar opacity slider adjusts the overlay from 15% to 90% so roads, route lines and map labels remain easier to see. The chosen opacity is saved locally on the device.
 - The overlay is restored after 3-D map style changes. Radar imagery availability, forecast-frame availability, update timing and zoom coverage depend on the public radar provider.
 - Radar pixels show estimated precipitation intensity, not exact precipitation at the road surface and not a confirmed road hazard. Check official weather alerts and current conditions.
+
+
+## On-map radar legend and frame type
+- When the radar overlay is enabled, a compact legend appears over the map in both map modes. It identifies the currently selected frame as **Observed** (radar imagery) or **Forecast / nowcast** (a provider-supplied short-range projection), and shows the selected frame time.
+- The observed and forecast swatches are explanatory labels; they do not represent a pixel-level probability scale or a road-condition rating. The legend follows the selected frame while stepping or animating and disappears when radar is switched off.
+- If the fallback provider supplies only historical frames, the legend labels those frames as observed and does not imply a forecast is available. The forecast label appears only when the selected frame is tagged as a provider nowcast.
