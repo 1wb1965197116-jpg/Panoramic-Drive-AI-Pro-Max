@@ -6,6 +6,11 @@ https://1wb1965197116-jpg.github.io/Panoramic-Drive-AI-Pro-Max/
 ## Publish with GitHub Pages
 Repository Settings → Pages → Deploy from a branch → branch `main` → folder `/(root)` → Save.
 
+## API key manager
+- A dedicated **API Keys** shortcut beside the main menu opens the sidebar and scrolls directly to the API Key Manager.
+- The manager stores up to 10 provider key entries locally on this browser/device; it is not a secure vault and does not synchronize across devices.
+- TomTom keys can be connected to the existing traffic features. Other provider keys remain saved for future integrations until those integrations are implemented.
+
 ## Included
 - Responsive mobile-first driving dashboard
 - Browser GPS tracking (requires HTTPS and location permission), with a live location marker and reported accuracy
