@@ -8,7 +8,8 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 
 ## Included
 - Responsive mobile-first driving dashboard
-- Browser GPS tracking (requires HTTPS and location permission)
+- Browser GPS tracking (requires HTTPS and location permission), with a live location marker and reported accuracy
+- GPS follow mode toggle, one-tap recenter control and device-compass heading indicator (device/browser support and permission required)
 - Full-screen interactive OpenStreetMap map on the main screen, with destination search overlay
 - Main map displays the calculated driving route, current GPS marker, destination and numbered stop markers
 - Driving route preview with distance and estimated duration
