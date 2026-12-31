@@ -132,3 +132,8 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Checkpoints are ordered along the calculated route and generated at roughly 5 km intervals. GPS matching uses nearest route geometry points and is an approximation.
 - Auto-select can be switched off; manual checkpoint buttons remain available. Selecting a manual checkpoint moves the auto-follow sequence forward from that checkpoint.
 - This feature only requests Google Street View at checkpoint coordinates. It does not verify imagery coverage, guarantee panorama loading, or provide continuous road video. Keep the phone stationary and do not operate the app while driving.
+
+## GPS route progress dashboard
+- Sidebar route-progress card displays GPS-matched progress percentage, travelled distance, remaining route distance, next waypoint and an estimated arrival time.
+- Progress is projected onto the OSRM route geometry and updates when the browser receives usable GPS fixes. GPS accuracy and route geometry affect the estimate.
+- Estimated arrival apportions the original OSRM route duration by remaining route distance. It excludes live traffic, waiting time and stop delays; it is not guaranteed navigation guidance.
