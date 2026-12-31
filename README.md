@@ -324,3 +324,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Official weather alerts and mapped roadwork/restriction findings that have usable coordinates are now marked on both the 2-D and 3-D maps. Weather markers use the first sampled route point inside the alert polygon when polygon geometry is available; point-sampled alerts use the NWS sample coordinate. Roadwork markers use the returned OpenStreetMap way center.
 - Tap a marker to see the event/name, severity or map status, approximate miles ahead, and (for roadwork) lateral distance from the planned route. Weather markers also show the alert end/expiry time when supplied.
 - Markers refresh with each completed hazard check and are rebuilt after a 3-D map style change. Missing or unusable coordinates are not guessed, so some listed findings may have no map pin. Polygon intersection is based on sampled route vertices and the mapped roadwork marker is a way center, not a surveyed work-zone boundary.
+
+
+## Select a hazard and locate it on the map
+- Each road hazard result with a usable coordinate includes a **Show on map** action. Selecting it moves the active 2-D or 3-D map to the reported point and opens that marker's details popup.
+- Findings without reliable coordinates remain in the list without a map-jump action. The map jump uses the current map mode and does not change the route or start navigation.
