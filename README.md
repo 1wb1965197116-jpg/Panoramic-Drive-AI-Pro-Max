@@ -20,6 +20,8 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Parked-car location capture using current GPS, with walking/driving directions and delete/update controls
 - Recent destination history (up to 10) with quick selection, individual removal and clear-history control
 - Calculated route history (up to 20) with saved stops, estimated distance/time, reload and delete controls
+- Trip organizer with custom folder names and purpose tags (Personal, Work, Family, Vacation, Business, Road trip or Other)
+- Saved trips and calculated routes are visually grouped by folder; one-tap reopen restores the route and recalculates it when GPS is available
 - Saved trips, favorites, parked-car location, recent destinations and route history use browser local storage on the current device; they are not account-synced or cloud-backed
 - Google Maps driving-route handoff
 - Panorama-style illustrative demo view
