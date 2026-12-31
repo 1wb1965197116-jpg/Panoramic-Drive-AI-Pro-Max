@@ -412,3 +412,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - GPS camera-follow updates keep the compass bearing reference synchronized, reducing duplicate or stale compass camera corrections.
 - Switching North Up / Direction Up resets the bearing reference immediately so the next compass update is compared with the active orientation.
 - Compass and GPS headings remain device-dependent visual aids; verify surroundings and follow road signs.
+
+
+### Compass sensor source and permission handling
+- Compass setup now registers one standard device-orientation listener instead of two overlapping listeners, and repeated taps do not register duplicate handlers.
+- The app accepts the iPhone compass heading when supplied, or an alpha heading only when the browser marks the orientation as absolute. Relative orientation readings are ignored because they are not a reliable north-referenced compass.
+- Compass smoothing is reset when the sensor is enabled, and GPS course remains available as the fallback. Sensor availability varies by browser and device.
