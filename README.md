@@ -143,3 +143,9 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - The route-progress panel also shows the shortest GPS distance from the planned route geometry.
 - Positions more than 150 metres from the route are marked as approximate; positions more than 500 metres away show an off-route warning because the progress estimate may be misleading.
 - This is a geometric comparison, not a traffic-aware or map-matched navigation engine. Follow road signs and use a dedicated navigation app for reliable turn-by-turn directions.
+
+
+## Upcoming turn and next-stop distance
+- The route-progress card shows the next planned stop and approximate remaining distance to it, plus the next OSRM maneuver instruction and distance to that maneuver.
+- Maneuver and stop distances are projected onto the route geometry and update with usable GPS fixes. They may be approximate, particularly when GPS is inaccurate or the vehicle is off route.
+- This is a preview aid, not dependable turn-by-turn navigation. Live traffic, lane guidance, stop dwell time and guaranteed voice guidance are not included.
