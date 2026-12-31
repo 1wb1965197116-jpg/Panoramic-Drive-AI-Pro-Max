@@ -399,3 +399,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Drag the grip to reposition each panel, then use − or + to collapse or expand it. The position and collapsed state are saved locally on the device.
 - Hidden guidance and hazard panels remain hidden when there is no active guidance or no located hazard result; the added panel wrapper does not display an empty control.
 - Keep the maneuver HUD positioned where it does not obscure the road or other essential information. Use controls only while safely stopped or have a passenger operate them.
+
+
+### Smoother compass and 3-D camera heading
+- Compass readings are filtered with circular-angle smoothing so heading changes across 0°/360° do not jump through the full compass.
+- In 3-D follow mode, compass-driven camera bearing updates are rate-limited and require a meaningful heading change, reducing rapid camera corrections from noisy device sensors.
+- GPS and compass heading quality still depend on the phone, motion, calibration and browser sensor permissions. This is a visual aid, not a certified navigation instrument; keep attention on the road.
