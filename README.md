@@ -219,3 +219,9 @@ The 3-D map theme control cycles through Auto, Day, and Night. Auto follows the 
 - These names come from OSRM route steps, which expose the mapped way name/reference and maneuver location. The next-turn distance is projected from the GPS-matched position onto the planned route geometry and is displayed in miles.
 - The HUD identifies the next maneuver/road, not necessarily the formal name of the cross street. Some mapped roads have no name, and GPS drift, missing map data, rerouting, or travel off the planned route can make the displayed road or distance approximate. If the route service does not provide a name, the app shows an unavailable/turn instruction fallback rather than inventing a street name.
 - This is route-preview guidance, not certified turn-by-turn navigation. Follow road signs and use a dedicated navigation system where dependable guidance is required.
+
+## Mapped lane guidance and highway exit details
+- The main driving HUD reads lane indications from the first intersection attached to the next OSRM route step. Each lane is drawn with its mapped arrow(s); lanes marked valid by the routing response are highlighted. The panel reports how many mapped lanes support the maneuver.
+- When the route step includes exit labels or destination signage, the HUD displays the exit and/or “Toward” destinations, plus the road reference when present.
+- Lane, exit and destination-sign metadata are optional in the public routing data and are often absent. The app explicitly shows when no lane or exit data is available; it never fabricates a lane recommendation or exit number.
+- This information is advisory only. Roadworks, temporary signs, lane closures, GPS mismatch, and stale or incomplete map data may make it unsuitable for a maneuver. Follow posted signs and road markings; do not make abrupt lane changes based on the display.
