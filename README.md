@@ -137,3 +137,9 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Sidebar route-progress card displays GPS-matched progress percentage, travelled distance, remaining route distance, next waypoint and an estimated arrival time.
 - Progress is projected onto the OSRM route geometry and updates when the browser receives usable GPS fixes. GPS accuracy and route geometry affect the estimate.
 - Estimated arrival apportions the original OSRM route duration by remaining route distance. It excludes live traffic, waiting time and stop delays; it is not guaranteed navigation guidance.
+
+
+## Route progress GPS confidence
+- The route-progress panel also shows the shortest GPS distance from the planned route geometry.
+- Positions more than 150 metres from the route are marked as approximate; positions more than 500 metres away show an off-route warning because the progress estimate may be misleading.
+- This is a geometric comparison, not a traffic-aware or map-matched navigation engine. Follow road signs and use a dedicated navigation app for reliable turn-by-turn directions.
