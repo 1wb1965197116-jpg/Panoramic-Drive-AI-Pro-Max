@@ -79,3 +79,11 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - GPS requests use high accuracy and do not accept a cached location as the initial fix. The app displays the reported accuracy and draws an approximate accuracy circle around the GPS marker.
 - The map only automatically follows a GPS fix when the browser reports accuracy of 100 metres or better. Weaker fixes remain visible but are labelled as weak; the app suggests moving near a window or outdoors.
 - The displayed accuracy is the device/browser's estimate, not a guarantee of the phone's true position. The user must grant location permission and tap Start GPS or Locate me. Search ranking is a proximity preference, not a strict geographic boundary, so searches for distant destinations remain possible.
+
+
+## GPS accuracy and diagnostics
+- Starting GPS performs a fresh one-shot location request and starts a high-accuracy live watch; cached positions are not requested.
+- Every GPS fix displays coordinates, reported horizontal accuracy, and approximate age. The app distinguishes strong fixes (30 m or better), usable fixes (100 m or better), and weak or stale fixes.
+- Weak or stale fixes are not accepted as a route origin and do not move the map camera. The app waits for a fresh fix with reported accuracy of 100 m or better before calculating a route.
+- The location marker and accuracy circle visualize the position and device-reported uncertainty. These are phone/browser estimates, not calibration performed by the app.
+- On iPhone, verify Settings > Privacy & Security > Location Services is on, then Safari Websites location permission is set to While Using and Precise Location is enabled. For best results, test outdoors with the page open. iOS does not expose a software control that can recalibrate the phone's GPS receiver.
