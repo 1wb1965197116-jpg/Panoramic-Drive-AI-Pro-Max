@@ -14,6 +14,7 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Separate 3-D driving map using the OpenFreeMap Liberty vector style, with 3-D building extrusions where mapped building-height data is available
 - Separate 2-D OpenStreetMap view remains available; switch between 2-D and 3-D without losing the planned route
 - Adjustable 3-D camera pitch, GPS-following vehicle marker and route overlay
+- Smoothly interpolated GPS vehicle-marker movement between phone location updates, with a closer road-follow camera when GPS follow is enabled
 - Main map displays the calculated driving route, current GPS marker, destination and numbered stop markers
 - Driving route preview with distance and estimated duration
 - Up to 3 intermediate stops, with reorder and remove controls
