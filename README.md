@@ -125,3 +125,10 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Selecting a checkpoint asks Google Maps for a panorama at that coordinate; the external Google Maps option uses the currently selected checkpoint.
 - These are route-coordinate shortcuts, not verified Street View coverage locations. Google may show nearby imagery, no imagery, or block the embedded viewer. No API key or paid service was added.
 - The app does not continuously move the panorama with the vehicle or automatically verify coverage along the route.
+
+
+## GPS-driven panorama checkpoint selection
+- While the in-app panorama panel is open, the optional Auto-select control can use reliable GPS fixes to advance to the next route checkpoint when the phone is within approximately 450 metres of it.
+- Checkpoints are ordered along the calculated route and generated at roughly 5 km intervals. GPS matching uses nearest route geometry points and is an approximation.
+- Auto-select can be switched off; manual checkpoint buttons remain available. Selecting a manual checkpoint moves the auto-follow sequence forward from that checkpoint.
+- This feature only requests Google Street View at checkpoint coordinates. It does not verify imagery coverage, guarantee panorama loading, or provide continuous road video. Keep the phone stationary and do not operate the app while driving.
