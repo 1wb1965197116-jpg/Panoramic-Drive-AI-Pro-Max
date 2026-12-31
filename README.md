@@ -288,3 +288,5 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - When the radar overlay is enabled, a compact legend appears over the map in both map modes. It identifies the currently selected frame as **Observed** (radar imagery) or **Forecast / nowcast** (a provider-supplied short-range projection), and shows the selected frame time.
 - The observed and forecast swatches are explanatory labels; they do not represent a pixel-level probability scale or a road-condition rating. The legend follows the selected frame while stepping or animating and disappears when radar is switched off.
 - If the fallback provider supplies only historical frames, the legend labels those frames as observed and does not imply a forecast is available. The forecast label appears only when the selected frame is tagged as a provider nowcast.
+
+- The forecast legend row is hidden when the active provider response contains no nowcast frames. In that case, the frame note explicitly says **Observed only**; this prevents the RainViewer past-radar fallback from appearing to offer a forecast.
