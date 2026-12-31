@@ -442,3 +442,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ### Consistent distance units across map details
 - Route weather map-pin labels, hazard-marker lateral distances from the route, and panoramic checkpoint labels now use the same selected distance format as the rest of the app.
 - These labels default to miles/feet and convert to kilometres/metres with the top-bar unit toggle; internal coordinates and routing calculations remain unchanged.
+
+
+### Route, weather and voice distance consistency
+- Calculated route summaries, saved-route history, weather reports and weather alert text now follow the selected miles/feet or kilometres/metres preference.
+- Forecast visibility uses the same distance formatter. Spoken turn-distance prompts and the no-upcoming-interchange distance also follow the selected unit preference.
