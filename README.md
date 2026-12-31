@@ -13,6 +13,7 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Driving route preview with distance and estimated duration
 - Up to 3 intermediate stops, with reorder and remove controls
 - Route corridor suggestions for fuel, restaurants/cafes, hotels, hospitals/clinics and EV charging
+- Suggested stops are inserted in approximate driving order along the calculated route; manual reorder and remove remain available
 - Google Maps driving-route handoff
 - Panorama-style illustrative demo view
 - Split-screen and map/panorama view selector
