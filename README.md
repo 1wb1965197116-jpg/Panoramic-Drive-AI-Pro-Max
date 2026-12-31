@@ -195,3 +195,9 @@ The 3-D driving controls include an orientation toggle. Direction Up rotates the
 ## Automatic and manual day/night map themes
 
 The 3-D map theme control cycles through Auto, Day, and Night. Auto follows the device's light/dark appearance preference; Day uses the OpenFreeMap Liberty style and Night uses the OpenFreeMap Dark style. Changing styles restores the app's terrain overlay and planned route after the new style loads. The 2-D Leaflet map retains its existing appearance. Both themes depend on OpenFreeMap's public style and tile service; network access is required, and provider availability or style details may change.
+
+
+## Live GPS speedometer (mph)
+- The main driving screen includes a compact speed display in miles per hour. It reads the browser/device GPS speed value (metres per second converted to mph) and lightly smooths updates to reduce display flicker.
+- The speed is shown only when the GPS fix is fresh and reported accuracy is 100 metres or better. If the device does not provide a speed value, or the GPS fix is weak or stale, the display shows an unavailable/waiting state instead of inventing a speed.
+- GPS speed is an estimate and may lag or fluctuate; compare with the vehicle's speedometer. This app is not a certified speedometer or speed-limit enforcement tool.
