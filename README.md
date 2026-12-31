@@ -418,3 +418,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Compass setup now registers one standard device-orientation listener instead of two overlapping listeners, and repeated taps do not register duplicate handlers.
 - The app accepts the iPhone compass heading when supplied, or an alpha heading only when the browser marks the orientation as absolute. Relative orientation readings are ignored because they are not a reliable north-referenced compass.
 - Compass smoothing is reset when the sensor is enabled, and GPS course remains available as the fallback. Sensor availability varies by browser and device.
+
+
+### Compass freshness and GPS fallback
+- Compass readings are now treated as fresh for 10 seconds after the last valid absolute/device compass event. If readings stop arriving, the 3-D camera and vehicle marker fall back to GPS course or the last known course instead of trusting an indefinitely old compass value.
+- The compass status is marked active only after a valid heading reading is received. This helps distinguish a granted sensor permission from an actually delivering compass sensor.
+- Browser sensor delivery can pause in the background or vary by device; keep the app visible and verify directions safely.
