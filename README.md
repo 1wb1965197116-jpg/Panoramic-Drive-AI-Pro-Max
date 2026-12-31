@@ -303,3 +303,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - After every sampled NWS point responds successfully, announcement cooldown entries for weather alerts no longer returned by the active feed are cleared. If the same official alert later becomes active again, it can be announced again.
 - If an NWS request fails, the app does not treat the missing response as proof that an alert was cleared. Existing severe map-banner information is retained during partial failures unless a current severe result is available.
 - NWS results are point-based samples along the route, not continuous coverage of every road. Updates depend on the next successful check; this does not replace official alerts, road signs or emergency instructions.
+
+
+## Staged approaching-hazard voice warnings
+- During an active GPS-guided route, newly checked weather-alert and mapped roadwork/restriction findings are anchored to the route progress at the time of the check.
+- When voice hazard announcements are enabled, the app can announce staged proximity warnings at approximately **1 mile**, **½ mile** and **¼ mile** as the vehicle approaches a reported hazard.
+- Each stage is announced once per report during the current browser session; a later stage can still be announced as the vehicle gets closer. The shortest-distance stage receives a higher speech priority.
+- Distances are estimates based on the route sample point and route progress, not exact boundaries of a weather-alert polygon or a verified roadwork location. GPS route matching and report coverage can be imperfect. Keep watching the road and follow official signs; do not rely on these warnings as a safety guarantee.
