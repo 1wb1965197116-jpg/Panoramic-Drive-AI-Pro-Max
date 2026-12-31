@@ -225,3 +225,9 @@ The 3-D map theme control cycles through Auto, Day, and Night. Auto follows the 
 - When the route step includes exit labels or destination signage, the HUD displays the exit and/or “Toward” destinations, plus the road reference when present.
 - Lane, exit and destination-sign metadata are optional in the public routing data and are often absent. The app explicitly shows when no lane or exit data is available; it never fabricates a lane recommendation or exit number.
 - This information is advisory only. Roadworks, temporary signs, lane closures, GPS mismatch, and stale or incomplete map data may make it unsuitable for a maneuver. Follow posted signs and road markings; do not make abrupt lane changes based on the display.
+
+## 3-D highway interchange preview
+- While a route is active, the driving HUD scans upcoming route maneuvers for mapped on-ramps, off-ramps, merges, forks, and roundabouts within 5,000 metres (about 3.1 miles).
+- The next matching maneuver is summarized with its route instruction, distance in miles, road name and road reference when available. A highlighted marker and label are placed at the maneuver location on the 3-D map.
+- The preview marker is restored after a map style/theme change. It advances as GPS route progress changes.
+- This is a route-step preview, not a live camera view of the interchange. It does not show every branching road or guarantee an exit number. It depends on routing data and usable GPS route matching; follow posted signs and do not rely on the marker alone.
