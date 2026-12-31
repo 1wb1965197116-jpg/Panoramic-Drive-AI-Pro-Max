@@ -149,3 +149,12 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - The route-progress card shows the next planned stop and approximate remaining distance to it, plus the next OSRM maneuver instruction and distance to that maneuver.
 - Maneuver and stop distances are projected onto the route geometry and update with usable GPS fixes. They may be approximate, particularly when GPS is inaccurate or the vehicle is off route.
 - This is a preview aid, not dependable turn-by-turn navigation. Live traffic, lane guidance, stop dwell time and guaranteed voice guidance are not included.
+
+
+## Automatic trip alerts and weather ahead
+- The sidebar includes optional proximity alerts for upcoming route maneuvers and planned stops. On-screen alerts are enabled by default; spoken turn/stop alerts are a separate opt-in setting.
+- Alerts are triggered from GPS-based route progress at approximate advance distances (turns: 500 m and 200 m; stops: 1 km and 300 m). They are one-time per stage for each calculated route.
+- The weather-ahead panel samples up to four points along the remaining route and requests hourly temperature, precipitation probability, weather condition, wind and visibility from the free Open-Meteo forecast API. Forecast times are estimated from the original route duration and do not include traffic.
+- Tap **Check weather ahead** to refresh. If weather voice broadcast is enabled, the app reads the sampled route forecast after a manual refresh. The weather panel also refreshes when a new route is calculated.
+- Forecasts are point samples, not radar, live road-weather sensors, official warnings or guarantees. Open-Meteo availability, forecast coverage and network access affect results. Alerts and speech require the page to remain open with usable GPS; iOS background execution and audio behavior are not guaranteed.
+- Weather and route alerts are informational only. Check official local weather alerts and never operate the phone while driving.
