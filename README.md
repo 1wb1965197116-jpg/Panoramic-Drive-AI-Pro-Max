@@ -13,7 +13,8 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Full-screen interactive OpenStreetMap map on the main screen, with destination search overlay
 - Separate 3-D driving map using the OpenFreeMap Liberty vector style, with 3-D building extrusions where mapped building-height data is available
 - Separate 2-D OpenStreetMap view remains available; switch between 2-D and 3-D without losing the planned route
-- Adjustable 3-D camera pitch, GPS-following vehicle marker and route overlay
+- Adjustable 3-D camera pitch (40°, 50° and 60°), GPS-following vehicle marker and route overlay
+- Road-ahead camera framing: in GPS follow mode, shifts the vehicle toward the lower part of the screen to show more road ahead; can be switched off with the Road ahead control
 - Optional 3-D ground elevation and subtle hillshade using public AWS Terrain Tiles (Terrarium format), with an on-screen terrain on/off control
 - Smoothly interpolated GPS vehicle-marker movement between phone location updates, with a closer road-follow camera when GPS follow is enabled
 - Main map displays the calculated driving route, current GPS marker, destination and numbered stop markers
@@ -178,3 +179,9 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - The elevation source is public and does not require an AWS account or API key according to the AWS Open Data Registry. It is an internet dependency; tile availability, network access and the underlying elevation resolution vary by location. Terrain is not a road-surface model and must not be used to judge road grade, clearance, flood risk or driving safety.
 - Terrain can be turned off without changing the 2-D Leaflet map, route, GPS marker or 3-D building style. The 3-D view remains dependent on OpenFreeMap vector tiles and the AWS elevation tile service.
 - Attribution and dataset details: [AWS Open Data Registry — Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) and [Mapzen Terrain Tiles attribution/license](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
+
+
+## Road-ahead camera framing
+- When GPS follow is active, the 3-D camera uses the device heading, maintains a close road-follow zoom and offsets the camera framing so the vehicle sits lower in the visible map area, revealing more of the route ahead.
+- The **Road ahead: ON/OFF** control enables or disables this framing offset. Manually dragging or zooming the map pauses GPS follow; tap **Follow car** or the follow arrow to resume.
+- Camera pitch choices are 40°, 50° and 60°, within the documented MapLibre camera pitch range. The phone's reported heading may be unavailable or noisy at low speeds, and GPS updates can lag; this is a camera-follow preview, not lane-level or road-center map matching.
