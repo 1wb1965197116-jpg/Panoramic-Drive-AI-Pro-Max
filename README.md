@@ -57,3 +57,10 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Destination search is a floating input window over the map.
 - GPS, route planning, intermediate stops, route discovery, trip folders, saved trips, favorites, parked-car location, recent destinations, route history, quick places, and system status are contained in a slide-out sidebar.
 - Open the sidebar with the menu icon; close it with the close icon, by tapping the shaded area, or by pressing Escape.
+
+
+## Voice search and spoken route guidance
+- A microphone button beside the main destination search uses the browser Speech Recognition API when available; recognized words are sent to the existing OpenStreetMap place search.
+- Route requests ask OSRM for maneuver steps. The sidebar includes spoken-guidance on/off and repeat-next-instruction controls using the browser Speech Synthesis API.
+- Guidance advances using the device GPS position and approximate distance to each route maneuver. Browser support, microphone permission, GPS accuracy, connectivity, and the public routing service affect availability and reliability.
+- This is a basic preview, not a safety-certified navigation system. It does not provide live traffic, lane guidance, guaranteed rerouting, or dependable background voice guidance. Use a dedicated navigation app for driving and do not operate the app while moving.
