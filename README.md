@@ -392,3 +392,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ### Movable-panel recovery after screen rotation
 - If a panel has been dragged, its saved position is automatically clamped back inside the visible screen after a browser resize or phone orientation change.
 - This prevents a previously saved control from becoming stranded partly or fully off-screen when switching between portrait and landscape. The adjustment is saved locally; panels that have not been moved keep their normal default placement.
+
+
+### Movable driving guidance and hazard panels
+- The on-map next-maneuver guidance HUD, quick hazard selector, and 3-D driving-view status note now also have movable grip bars and collapse/expand controls, alongside the existing map/search, speed, radar, and navigation controls.
+- Drag the grip to reposition each panel, then use − or + to collapse or expand it. The position and collapsed state are saved locally on the device.
+- Hidden guidance and hazard panels remain hidden when there is no active guidance or no located hazard result; the added panel wrapper does not display an empty control.
+- Keep the maneuver HUD positioned where it does not obscure the road or other essential information. Use controls only while safely stopped or have a passenger operate them.
