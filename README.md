@@ -190,3 +190,8 @@ Do not operate or interact with the app while driving. Set destinations and perm
 ## North Up / Direction Up orientation
 
 The 3-D driving controls include an orientation toggle. Direction Up rotates the map to the vehicle's GPS/device heading while keeping the car symbol aligned with the screen. North Up keeps the map bearing at zero and rotates the car symbol to show its heading. The compass updates respect the selected mode. The 2-D Leaflet map remains north-up. Heading quality depends on the phone's GPS/device compass and may be unavailable or unstable at low speed; this is a map-orientation aid, not lane-level positioning.
+
+
+## Automatic and manual day/night map themes
+
+The 3-D map theme control cycles through Auto, Day, and Night. Auto follows the device's light/dark appearance preference; Day uses the OpenFreeMap Liberty style and Night uses the OpenFreeMap Dark style. Changing styles restores the app's terrain overlay and planned route after the new style loads. The 2-D Leaflet map retains its existing appearance. Both themes depend on OpenFreeMap's public style and tile service; network access is required, and provider availability or style details may change.
