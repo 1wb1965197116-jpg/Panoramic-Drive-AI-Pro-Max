@@ -457,3 +457,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Calculated route summaries and saved-route history use the selected distance units.
 - Weather cards, route-weather alert summaries and forecast visibility use the selected units as well.
 - Spoken turn-distance prompts and the fallback distance for the next mapped interchange also follow the unit toggle.
+
+
+## 3-D driving marker GPS reliability
+- Weak or inaccurate GPS readings may still be shown as an amber phone-location marker for diagnostic visibility, but they no longer move the 3-D driving car marker or trigger 3-D GPS camera-follow.
+- The 3-D car marker and follow camera update only when a location fix passes the existing GPS usability checks (valid coordinates, accuracy at or better than 100 metres, and age no more than 30 seconds).
+- Route progress, voice guidance, traffic checks, and hazard checks already require a usable fix; this change aligns 3-D marker movement with those safeguards.
