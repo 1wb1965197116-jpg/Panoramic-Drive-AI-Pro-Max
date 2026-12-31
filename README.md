@@ -17,7 +17,10 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Stop cards show available mapped address, phone tap-to-call, opening-hours, cuisine, map and website details when OpenStreetMap contains them
 - Save up to 30 trips and reload destinations with up to 3 stops
 - Save favorite destinations and set them as a trip destination
-- Saved trips and favorites use browser local storage on the current device; they are not account-synced or cloud-backed
+- Parked-car location capture using current GPS, with walking/driving directions and delete/update controls
+- Recent destination history (up to 10) with quick selection, individual removal and clear-history control
+- Calculated route history (up to 20) with saved stops, estimated distance/time, reload and delete controls
+- Saved trips, favorites, parked-car location, recent destinations and route history use browser local storage on the current device; they are not account-synced or cloud-backed
 - Google Maps driving-route handoff
 - Panorama-style illustrative demo view
 - Split-screen and map/panorama view selector
