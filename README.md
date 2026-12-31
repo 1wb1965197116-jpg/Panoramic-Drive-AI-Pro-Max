@@ -67,7 +67,7 @@ Do not operate or interact with the app while driving. Set destinations and perm
 
 
 ## Multi-destination selection and off-route recalculation
-- After choosing a search result as the final destination, the map presents two clear actions: **Add another destination** or **Start trip**.
+- Every search-result location now has one **Select this location** action. Selecting it always opens the map prompt with two clear choices: **Add another destination** or **Start trip**. The old one-tap Add stop action was removed so a location cannot bypass that decision.
 - Adding another destination moves the current selection into the ordered intermediate-stop list and clears the search box for the next destination. Up to three intermediate stops are supported in this preview.
 - During an active route, GPS fixes with reasonable reported accuracy are compared with the route line. Several consecutive fixes more than approximately 110 metres from the route trigger a recalculation from the current GPS position while retaining the configured stops and final destination.
 - Automatic recalculation is throttled to avoid repeated public routing requests. It depends on GPS accuracy and the availability of the public OSRM routing service; it is not guaranteed turn detection or production-grade navigation.
