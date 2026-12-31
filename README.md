@@ -387,3 +387,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Drag a panel by its small grip bar; tap − to collapse it or + to expand it.
 - Panel positions and collapsed states are saved locally in the browser on that device.
 - The map itself remains pannable; panel dragging starts only from each panel's grip.
+
+
+### Movable-panel recovery after screen rotation
+- If a panel has been dragged, its saved position is automatically clamped back inside the visible screen after a browser resize or phone orientation change.
+- This prevents a previously saved control from becoming stranded partly or fully off-screen when switching between portrait and landscape. The adjustment is saved locally; panels that have not been moved keep their normal default placement.
