@@ -11,6 +11,10 @@
 .search-pop{z-index:1121}
 .map-tools,.drive-mode-controls,.drive-limit,.drive-speed,.drive-hud,.road-hazard-quicklist,.map-severe-alert,.radar-map-legend,.streetview-button{touch-action:pan-y}
 #streetViewFloatPanel:has(>button[hidden]),#severeAlertFloatPanel:has(>button[hidden]){display:none!important}
+.map-float-panel:has(>.map-float-content>[hidden]){display:none!important}
+#driveHud.map-float-panel{pointer-events:none}
+#driveHud.map-float-panel>.map-float-grip{pointer-events:auto}
+#driveHud.map-float-panel.is-collapsed{pointer-events:auto}
 .map-float-panel{box-sizing:border-box;max-width:calc(100vw - 12px);max-height:calc(100dvh - 76px)}
 .map-float-grip{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:28px;padding:3px 5px;margin:-2px -2px 5px;border-radius:8px;background:#263b4deF;border:1px solid #61788b;color:#eaf5fc;font-size:10px;font-weight:800;letter-spacing:.3px;touch-action:none;cursor:grab;user-select:none;-webkit-user-select:none}
 .map-float-grip:active{cursor:grabbing}
@@ -45,7 +49,7 @@ function installMovableMapPanels(){
  const wrapFloatingButton=(id,wrapperId,name)=>{const button=$(id);if(!button||$(wrapperId))return;const cs=getComputedStyle(button),wrap=document.createElement('div');wrap.id=wrapperId;wrap.dataset.floatName=name;wrap.style.position=cs.position;wrap.style.zIndex=cs.zIndex;wrap.style.left=cs.left;wrap.style.top=cs.top;wrap.style.right=cs.right;wrap.style.bottom=cs.bottom;wrap.style.transform=cs.transform;wrap.style.width='max-content';wrap.style.display='inline-flex';button.parentNode.insertBefore(wrap,button);wrap.appendChild(button);button.style.position='static';button.style.left='auto';button.style.top='auto';button.style.right='auto';button.style.bottom='auto';button.style.transform='none';};
  wrapFloatingButton('streetView360','streetViewFloatPanel','Panoramic view');
  wrapFloatingButton('mapSevereAlert','severeAlertFloatPanel','Severe weather alert');
- const ids=['mapSearchPanel','mapToolsPanel','driveControlsPanel','driveLimit','driveSpeed','streetViewFloatPanel','severeAlertFloatPanel','radarMapLegend'];
+ const ids=['mapSearchPanel','mapToolsPanel','driveControlsPanel','driveLimit','driveSpeed','driveHud','roadHazardQuicklist','driveMapNote','streetViewFloatPanel','severeAlertFloatPanel','radarMapLegend'];
  const nodes=ids.map(id=>$(id)).filter(Boolean);
  const storageKey='pdrive_floating_panels_v1';
  let saved={};try{saved=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}}catch(e){saved={}}
