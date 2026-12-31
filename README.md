@@ -437,3 +437,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The **mi / ft** button in the top bar switches distance displays to kilometres and metres. Tap **km / m** to return to miles and feet.
 - The selected unit system is saved locally on the device and remains selected after reopening the app. Route progress and newly displayed search distances use the selected units.
 - Internal routing, GPS and provider calculations continue using their required metre-based values; only the user-facing distance presentation changes.
+
+
+### Consistent distance units across map details
+- Route weather map-pin labels, hazard-marker lateral distances from the route, and panoramic checkpoint labels now use the same selected distance format as the rest of the app.
+- These labels default to miles/feet and convert to kilometres/metres with the top-bar unit toggle; internal coordinates and routing calculations remain unchanged.
