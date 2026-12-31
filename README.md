@@ -326,6 +326,11 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Markers refresh with each completed hazard check and are rebuilt after a 3-D map style change. Missing or unusable coordinates are not guessed, so some listed findings may have no map pin. Polygon intersection is based on sampled route vertices and the mapped roadwork marker is a way center, not a surveyed work-zone boundary.
 
 
+## Quick hazard selector on the driving map
+- After a successful hazard check, up to eight findings with usable coordinates appear in a compact horizontal selector over the map. The selector distinguishes severe weather alerts from mapped roadwork/restrictions and shows each report's approximate distance ahead.
+- Tap a report to move the active 2-D or 3-D map to its mapped point and open the corresponding marker popup. The selector hides when no located findings are returned; reports without reliable coordinates remain available in the sidebar list.
+- This is a convenience control for a passenger or when safely stopped. Do not operate the app while driving; hazard distances and public-source locations remain approximate.
+
 ## Select a hazard and locate it on the map
 - Each road hazard result with a usable coordinate includes a **Show on map** action. Selecting it moves the active 2-D or 3-D map to the reported point and opens that marker's details popup.
 - Findings without reliable coordinates remain in the list without a map-jump action. The map jump uses the current map mode and does not change the route or start navigation.
