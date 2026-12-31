@@ -341,3 +341,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ## Select a hazard and locate it on the map
 - Each road hazard result with a usable coordinate includes a **Show on map** action. Selecting it moves the active 2-D or 3-D map to the reported point and opens that marker's details popup.
 - Findings without reliable coordinates remain in the list without a map-jump action. The map jump uses the current map mode and does not change the route or start navigation.
+
+
+### TomTom key verification
+- The Traffic settings include a **Test TomTom Traffic Flow key** action. Saving a key also attempts this check automatically when a usable GPS fix or route start is available.
+- A successful check confirms the key can retrieve Flow Segment Data at the current road location and displays current/free-flow speed in MPH. HTTP 403 indicates the key is not authorized for Traffic Flow; HTTP 429 indicates a request limit.
+- This check does **not** prove that Routing API or Traffic Incidents API access is enabled. Use the existing route-comparison and incident-check actions to test those services separately. The key remains stored locally in this browser and is never included in GitHub source.
