@@ -100,3 +100,14 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Business-name searches now query OpenStreetMap's Overpass database for mapped features with matching name or brand within 60 miles of the selected center.
 - Results are deduplicated by coordinates, filtered to the exact 60-mile radius, sorted closest-to-farthest, and display their distance.
 - If Overpass is unavailable, the app falls back to Nominatim address search, which returns fewer results. Public map data may be incomplete, and the service may throttle or time out on broad searches.
+
+
+## Nearby business categories
+- Main search includes category choices for grocery stores, gas stations, restaurants and cafes, hotels and motels, hospitals and clinics, pharmacies, EV chargers, parking, banks and ATMs, and hardware/home-improvement stores.
+- Category searches query mapped OpenStreetMap features within 60 miles of the selected center, then deduplicate, filter and sort by straight-line distance. An optional name narrows category matches.
+- Search results remain dependent on community map coverage and public Overpass service availability.
+
+## 360-degree Street View during a route
+- After a route is calculated and a reliable GPS fix is available, a 360° Street View shortcut appears on the main map.
+- The shortcut opens Google Maps' panorama viewer at the phone's current coordinates. Google displays a panorama only where imagery coverage exists; it may choose the nearest available panorama rather than the exact GPS point.
+- This free shortcut opens the panorama in Google Maps or the browser; it does not embed a live 360° viewer inside the app. An in-app Google Street View embed requires a Google Maps Embed API key. Google's Embed API currently requires a valid key, even though its requests are offered at no charge.
