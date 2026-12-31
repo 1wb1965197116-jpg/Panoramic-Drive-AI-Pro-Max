@@ -405,3 +405,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Compass readings are filtered with circular-angle smoothing so heading changes across 0°/360° do not jump through the full compass.
 - In 3-D follow mode, compass-driven camera bearing updates are rate-limited and require a meaningful heading change, reducing rapid camera corrections from noisy device sensors.
 - GPS and compass heading quality still depend on the phone, motion, calibration and browser sensor permissions. This is a visual aid, not a certified navigation instrument; keep attention on the road.
+
+
+### Unified compass and GPS heading for 3-D driving view
+- The 3-D car marker and direction-up camera now prefer the smoothed device compass heading when compass permission and readings are available; otherwise they fall back to GPS course and the last known heading.
+- GPS camera-follow updates keep the compass bearing reference synchronized, reducing duplicate or stale compass camera corrections.
+- Switching North Up / Direction Up resets the bearing reference immediately so the next compass update is compared with the active orientation.
+- Compass and GPS headings remain device-dependent visual aids; verify surroundings and follow road signs.
