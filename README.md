@@ -354,3 +354,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The existing TomTom traffic key is automatically imported into the manager as **TomTom primary** on the device when no TomTom entry exists. Adding a TomTom key in the manager also activates it for the existing Traffic Flow, traffic-aware Routing, and Incident features and starts the Traffic Flow test.
 - Removing the active TomTom entry also clears the app's active TomTom key on that device. Other provider keys are stored for future integrations only; they are not represented as connected or functional until their feature integration is built and tested.
 - The manager stores keys in browser localStorage on the current device. This is convenient but is **not a secure secrets vault**; use restricted client keys only, do not store privileged server credentials, and do not expect keys to sync to another browser or device.
+
+
+### API Key Manager visibility and app refresh
+- The API Key Manager is a separate top-level sidebar card, directly before the Live Traffic & Congestion card. It is not nested inside the traffic card.
+- The service-worker shell cache version is incremented when the app shell changes so previously cached HTML is replaced on activation. If an older app view remains open, close and reopen the app or refresh the page once while online.
