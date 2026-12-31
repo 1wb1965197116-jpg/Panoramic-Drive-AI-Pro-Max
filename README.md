@@ -64,3 +64,10 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Route requests ask OSRM for maneuver steps. The sidebar includes spoken-guidance on/off and repeat-next-instruction controls using the browser Speech Synthesis API.
 - Guidance advances using the device GPS position and approximate distance to each route maneuver. Browser support, microphone permission, GPS accuracy, connectivity, and the public routing service affect availability and reliability.
 - This is a basic preview, not a safety-certified navigation system. It does not provide live traffic, lane guidance, guaranteed rerouting, or dependable background voice guidance. Use a dedicated navigation app for driving and do not operate the app while moving.
+
+
+## Multi-destination selection and off-route recalculation
+- After choosing a search result as the final destination, the map presents two clear actions: **Add another destination** or **Start trip**.
+- Adding another destination moves the current selection into the ordered intermediate-stop list and clears the search box for the next destination. Up to three intermediate stops are supported in this preview.
+- During an active route, GPS fixes with reasonable reported accuracy are compared with the route line. Several consecutive fixes more than approximately 110 metres from the route trigger a recalculation from the current GPS position while retaining the configured stops and final destination.
+- Automatic recalculation is throttled to avoid repeated public routing requests. It depends on GPS accuracy and the availability of the public OSRM routing service; it is not guaranteed turn detection or production-grade navigation.
