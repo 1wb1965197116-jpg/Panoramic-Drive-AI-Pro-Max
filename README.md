@@ -231,3 +231,10 @@ The 3-D map theme control cycles through Auto, Day, and Night. Auto follows the 
 - The next matching maneuver is summarized with its route instruction, distance in miles, road name and road reference when available. A highlighted marker and label are placed at the maneuver location on the 3-D map.
 - The preview marker is restored after a map style/theme change. It advances as GPS route progress changes.
 - This is a route-step preview, not a live camera view of the interchange. It does not show every branching road or guarantee an exit number. It depends on routing data and usable GPS route matching; follow posted signs and do not rely on the marker alone.
+
+## Automatic road-hazard and official weather-alert checks
+- The sidebar includes a manual **Check road hazards ahead** action and an **Automatic hazard checks** toggle (enabled by default and saved locally). With a usable GPS fix and an active route, automatic checks are throttled to once every five minutes.
+- The app queries the National Weather Service active-alert point endpoint for the current/next sampled route locations and displays alert event, severity, headline, expiration when supplied, and distance along the route. NWS documents point-based active alerts at `/alerts/active?point=latitude,longitude`. See the official [NWS Alerts API documentation](https://www.weather.gov/documentation/services-web-alerts).
+- It also checks OpenStreetMap/Overpass for mapped road construction and access restrictions near the next sampled route point. This is community map data, not a verified real-time road-closure or crash feed.
+- The app does **not** have a live accident, police, traffic-camera, or emergency-services incident feed. A result saying no matching reports were returned does not mean the road is clear. Network failures and missing map data can leave hazards undiscovered.
+- Weather warnings and road conditions are advisory. Confirm severe weather with official NWS sources, obey road signs, and never interact with the app while driving; have a passenger operate it or stop safely.
