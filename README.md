@@ -185,3 +185,8 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - When GPS follow is active, the 3-D camera uses the device heading, maintains a close road-follow zoom and offsets the camera framing so the vehicle sits lower in the visible map area, revealing more of the route ahead.
 - The **Road ahead: ON/OFF** control enables or disables this framing offset. Manually dragging or zooming the map pauses GPS follow; tap **Follow car** or the follow arrow to resume.
 - Camera pitch choices are 40°, 50° and 60°, within the documented MapLibre camera pitch range. The phone's reported heading may be unavailable or noisy at low speeds, and GPS updates can lag; this is a camera-follow preview, not lane-level or road-center map matching.
+
+
+## North Up / Direction Up orientation
+
+The 3-D driving controls include an orientation toggle. Direction Up rotates the map to the vehicle's GPS/device heading while keeping the car symbol aligned with the screen. North Up keeps the map bearing at zero and rotates the car symbol to show its heading. The compass updates respect the selected mode. The 2-D Leaflet map remains north-up. Heading quality depends on the phone's GPS/device compass and may be unavailable or unstable at low speed; this is a map-orientation aid, not lane-level positioning.
