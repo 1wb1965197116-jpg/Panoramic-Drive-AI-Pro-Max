@@ -201,3 +201,10 @@ The 3-D map theme control cycles through Auto, Day, and Night. Auto follows the 
 - The main driving screen includes a compact speed display in miles per hour. It reads the browser/device GPS speed value (metres per second converted to mph) and lightly smooths updates to reduce display flicker.
 - The speed is shown only when the GPS fix is fresh and reported accuracy is 100 metres or better. If the device does not provide a speed value, or the GPS fix is weak or stale, the display shows an unavailable/waiting state instead of inventing a speed.
 - GPS speed is an estimate and may lag or fluctuate; compare with the vehicle's speedometer. This app is not a certified speedometer or speed-limit enforcement tool.
+
+
+## Nearby mapped speed-limit display
+- The main driving screen now checks OpenStreetMap road data near a fresh, usable GPS fix and displays the closest nearby road segment with a numeric `maxspeed` tag, converted to MPH. It refreshes after meaningful movement or a time interval and includes a manual refresh control.
+- The road label and distance are shown so the displayed value is traceable to the nearest mapped segment. The app does not infer a speed limit from road type, and it shows no number when no nearby numeric limit is mapped.
+- OpenStreetMap speed-limit coverage can be missing, outdated, or incomplete; the nearest mapped road may not be the road or direction the vehicle is travelling on. Conditional, temporary, lane-specific, school-zone, and direction-specific limits may not be fully represented. Always obey posted signs and local law. This feature is informational only, not a certified speed-limit recognition system.
+- The lookup uses public Overpass endpoints and requires an internet connection; rate limits or outages can make the display unavailable.
