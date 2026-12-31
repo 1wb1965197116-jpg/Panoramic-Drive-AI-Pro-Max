@@ -6,6 +6,12 @@ https://1wb1965197116-jpg.github.io/Panoramic-Drive-AI-Pro-Max/
 ## Publish with GitHub Pages
 Repository Settings → Pages → Deploy from a branch → branch `main` → folder `/(root)` → Save.
 
+## TomTom API diagnostics
+- The **Test TomTom Traffic Flow key** button checks road-speed access at a current GPS or route point.
+- The **Test TomTom Routing API** button sends a traffic-aware route request for the current planned route and reports whether Routing API access works. It does not replace or change the active route.
+- The **Check accidents, closures & disabled vehicles** control tests the separate Traffic Incidents API while checking the route. A successful response with no matching incidents does not prove the road is clear.
+- Each TomTom product is tested independently; success for Traffic Flow does not guarantee Routing or Traffic Incidents access.
+
 ## API key manager
 - A dedicated **API Keys** shortcut beside the main menu opens the sidebar and scrolls directly to the API Key Manager.
 - The manager stores up to 10 provider key entries locally on this browser/device; it is not a secure vault and does not synchronize across devices.
