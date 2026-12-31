@@ -290,3 +290,5 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - If the fallback provider supplies only historical frames, the legend labels those frames as observed and does not imply a forecast is available. The forecast label appears only when the selected frame is tagged as a provider nowcast.
 
 - The forecast legend row is hidden when the active provider response contains no nowcast frames. In that case, the frame note explicitly says **Observed only**; this prevents the RainViewer past-radar fallback from appearing to offer a forecast.
+
+- The map legend can be collapsed to a small status strip or expanded to show the observed/forecast key and selected frame time. Its open/collapsed choice is saved locally on the device, and the legend can be collapsed to leave more of the map visible.
