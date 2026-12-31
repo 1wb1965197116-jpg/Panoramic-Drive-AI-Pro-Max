@@ -14,6 +14,7 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Separate 3-D driving map using the OpenFreeMap Liberty vector style, with 3-D building extrusions where mapped building-height data is available
 - Separate 2-D OpenStreetMap view remains available; switch between 2-D and 3-D without losing the planned route
 - Adjustable 3-D camera pitch, GPS-following vehicle marker and route overlay
+- Optional 3-D ground elevation and subtle hillshade using public AWS Terrain Tiles (Terrarium format), with an on-screen terrain on/off control
 - Smoothly interpolated GPS vehicle-marker movement between phone location updates, with a closer road-follow camera when GPS follow is enabled
 - Main map displays the calculated driving route, current GPS marker, destination and numbered stop markers
 - Driving route preview with distance and estimated duration
@@ -170,3 +171,10 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Older saved route-history entries that contain kilometres are converted to miles when displayed; new entries store miles.
 - Weather forecasts display Fahrenheit, wind in mph and visibility in miles. Forecast API requests explicitly request Fahrenheit and mph.
 - Weather caution highlighting is reserved for forecast thunderstorms, snow, precipitation probability of 70% or higher, wind of 35 mph or higher, or visibility below one mile. These are app-generated forecast cautions, not official severe-weather alerts or road-condition reports.
+
+
+## 3-D terrain elevation
+- The 3-D MapLibre view requests Terrarium-encoded elevation tiles from the public AWS Terrain Tiles dataset (`elevation-tiles-prod`) and enables MapLibre's raster-DEM terrain rendering. A subtle hillshade layer can be switched with the **3-D Terrain: ON/OFF** control.
+- The elevation source is public and does not require an AWS account or API key according to the AWS Open Data Registry. It is an internet dependency; tile availability, network access and the underlying elevation resolution vary by location. Terrain is not a road-surface model and must not be used to judge road grade, clearance, flood risk or driving safety.
+- Terrain can be turned off without changing the 2-D Leaflet map, route, GPS marker or 3-D building style. The 3-D view remains dependent on OpenFreeMap vector tiles and the AWS elevation tile service.
+- Attribution and dataset details: [AWS Open Data Registry — Terrain Tiles](https://registry.opendata.aws/terrain-tiles/) and [Mapzen Terrain Tiles attribution/license](https://github.com/tilezen/joerd/blob/master/docs/attribution.md).
