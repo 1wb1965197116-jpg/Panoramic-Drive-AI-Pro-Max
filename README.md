@@ -118,3 +118,10 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - The panel attempts to load Google's Street View embed endpoint at the current GPS coordinates and includes an **Open in Google Maps** fallback.
 - Google may block embedded viewing in some browsers or return no panorama when imagery is unavailable. If the iframe is blank or blocked, use the external Google Maps button. This is a best-effort public embed URL, not a guaranteed supported API integration.
 - This does not provide continuous 360° imagery while driving; it opens a panorama at the phone's current position when the user taps the button. Do not interact with the panorama while driving.
+
+
+## Route panorama checkpoints
+- The in-app 360° panel now creates manual checkpoints along the calculated route, approximately every 5 km, with start/end points and a capped list for long routes.
+- Selecting a checkpoint asks Google Maps for a panorama at that coordinate; the external Google Maps option uses the currently selected checkpoint.
+- These are route-coordinate shortcuts, not verified Street View coverage locations. Google may show nearby imagery, no imagery, or block the embedded viewer. No API key or paid service was added.
+- The app does not continuously move the panorama with the vehicle or automatically verify coverage along the route.
