@@ -318,3 +318,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Roadwork distance is estimated along the route to the nearest mapped center; the card also shows the center's lateral distance from the route. This reduces nearby-but-off-route noise, but a way's center is not its full geometry: a long roadwork way that crosses the route may be missed, and a nearby parallel road may still be close.
 - Weather polygon matching samples the route's available geometry points, so very small intersections between sparse route points can be missed. Alerts without usable polygon geometry remain point-sampled and are labelled accordingly.
 - These are best-effort filters over public NWS and OpenStreetMap data, not a verified live road-closure database or a guarantee that a route is clear.
+
+
+## On-map route hazard markers
+- Official weather alerts and mapped roadwork/restriction findings that have usable coordinates are now marked on both the 2-D and 3-D maps. Weather markers use the first sampled route point inside the alert polygon when polygon geometry is available; point-sampled alerts use the NWS sample coordinate. Roadwork markers use the returned OpenStreetMap way center.
+- Tap a marker to see the event/name, severity or map status, approximate miles ahead, and (for roadwork) lateral distance from the planned route. Weather markers also show the alert end/expiry time when supplied.
+- Markers refresh with each completed hazard check and are rebuilt after a 3-D map style change. Missing or unusable coordinates are not guessed, so some listed findings may have no map pin. Polygon intersection is based on sampled route vertices and the mapped roadwork marker is a way center, not a surveyed work-zone boundary.
