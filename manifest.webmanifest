@@ -1,0 +1,8 @@
+{
+  "name": "Panoramic Drive AI Pro Max",
+  "short_name": "Panoramic Drive",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b1017",
+  "theme_color": "#10151d"
+}
