@@ -158,3 +158,10 @@ Do not operate or interact with the app while driving. Set destinations and perm
 - Tap **Check weather ahead** to refresh. If weather voice broadcast is enabled, the app reads the sampled route forecast after a manual refresh. The weather panel also refreshes when a new route is calculated.
 - Forecasts are point samples, not radar, live road-weather sensors, official warnings or guarantees. Open-Meteo availability, forecast coverage and network access affect results. Alerts and speech require the page to remain open with usable GPS; iOS background execution and audio behavior are not guaranteed.
 - Weather and route alerts are informational only. Check official local weather alerts and never operate the phone while driving.
+
+
+## Miles-first distance display and severe-weather cautions
+- Route totals, progress, remaining distance, next-turn and next-stop distances, GPS distance from route, saved route history, route panorama checkpoint labels, weather sample distances and nearby route-place distances are displayed in miles. GPS sensor accuracy continues to show metres because that is the precision unit reported by the phone.
+- Older saved route-history entries that contain kilometres are converted to miles when displayed; new entries store miles.
+- Weather forecasts display Fahrenheit, wind in mph and visibility in miles. Forecast API requests explicitly request Fahrenheit and mph.
+- Weather caution highlighting is reserved for forecast thunderstorms, snow, precipitation probability of 70% or higher, wind of 35 mph or higher, or visibility below one mile. These are app-generated forecast cautions, not official severe-weather alerts or road-condition reports.
