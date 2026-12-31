@@ -430,3 +430,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - GPS course is now used as a heading fallback only when the GPS reports movement of at least 3 mph, location accuracy is 50 metres or better, and the fix is no more than 10 seconds old.
 - At very low speed, while stopped, or with a weak/stale fix, the vehicle marker keeps its last usable heading rather than following unstable GPS course values. A fresh device compass reading still takes priority.
 - This reduces visual heading jumps at stoplights and parking areas; it does not improve GPS accuracy or provide certified navigation guidance.
+
+
+### Default miles and feet with unit conversion
+- Distance displays use **miles and feet by default**. Very short distances (under 0.1 mile) are shown in feet; longer distances are shown in miles.
+- The **mi / ft** button in the top bar switches distance displays to kilometres and metres. Tap **km / m** to return to miles and feet.
+- The selected unit system is saved locally on the device and remains selected after reopening the app. Route progress and newly displayed search distances use the selected units.
+- Internal routing, GPS and provider calculations continue using their required metre-based values; only the user-facing distance presentation changes.
