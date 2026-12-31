@@ -15,6 +15,9 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Route corridor suggestions for fuel, restaurants/cafes, hotels, hospitals/clinics and EV charging
 - Suggested stops are inserted in approximate driving order along the calculated route; manual reorder and remove remain available
 - Stop cards show available mapped address, phone tap-to-call, opening-hours, cuisine, map and website details when OpenStreetMap contains them
+- Save up to 30 trips and reload destinations with up to 3 stops
+- Save favorite destinations and set them as a trip destination
+- Saved trips and favorites use browser local storage on the current device; they are not account-synced or cloud-backed
 - Google Maps driving-route handoff
 - Panorama-style illustrative demo view
 - Split-screen and map/panorama view selector
