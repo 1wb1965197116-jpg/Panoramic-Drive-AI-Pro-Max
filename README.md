@@ -380,3 +380,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The Follow car control changes to Following car when enabled and resumes centering the 3-D camera on fresh GPS updates. The vehicle marker continues to update while camera-follow is paused.
 - GPS camera-follow runs only while the 3-D view is active; the 2-D map remains independently controlled.
 - This is a browser GPS/map preview, not safety-certified turn-by-turn navigation.
+
+### Full-screen maps and movable controls
+- Both the 2-D Leaflet map and 3-D MapLibre map now occupy the full viewport; the app header and controls float above the map.
+- Destination search, map tools, 3-D controls, speed and speed-limit panels, panoramic-view launcher, severe-weather alert launcher, and radar legend have drag handles and collapse/expand controls.
+- Drag a panel by its small grip bar; tap − to collapse it or + to expand it.
+- Panel positions and collapsed states are saved locally in the browser on that device.
+- The map itself remains pannable; panel dragging starts only from each panel's grip.
