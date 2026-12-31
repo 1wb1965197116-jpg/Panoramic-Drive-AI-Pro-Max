@@ -9,7 +9,8 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 ## Included
 - Responsive mobile-first driving dashboard
 - Browser GPS tracking (requires HTTPS and location permission)
-- OpenStreetMap map view and destination search
+- Full-screen interactive OpenStreetMap map on the main screen, with destination search overlay
+- Main map displays the calculated driving route, current GPS marker, destination and numbered stop markers
 - Driving route preview with distance and estimated duration
 - Up to 3 intermediate stops, with reorder and remove controls
 - Route corridor suggestions for fuel, restaurants/cafes, hotels, hospitals/clinics and EV charging
@@ -25,7 +26,7 @@ Repository Settings → Pages → Deploy from a branch → branch `main` → fol
 - Saved trips, favorites, parked-car location, recent destinations and route history use browser local storage on the current device; they are not account-synced or cloud-backed
 - Google Maps driving-route handoff
 - Panorama-style illustrative demo view
-- Split-screen and map/panorama view selector
+- Map-first layout with navigation, trip planning and saved tools organized in a slide-out sidebar
 - Quick nearby searches for gas, food, hospitals and parking
 - PWA manifest and service worker caching the app shell
 
