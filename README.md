@@ -693,3 +693,7 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ## Keyboard access for Panoramic Drive
 - Press **Escape** while the full-screen panoramic view is open to close it.
 - Closing the panorama returns keyboard focus to the **Panoramic Drive** launcher, so keyboard and assistive-technology users can continue from the control that opened it.
+
+## Movable map overlay controls
+- Map overlay panels show a **MOVE** grip and a **− / +** collapse/expand control. Drag a panel by its grip; tap the control to collapse or expand it.
+- Panel positions and collapsed states are saved locally on the device. The panel initializer also repairs a partially initialized panel so its grip and collapse control can be restored.
