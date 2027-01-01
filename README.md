@@ -474,3 +474,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - A mapped speed-limit response is applied only if the phone still has a usable, fresh GPS fix and the vehicle remains within 0.12 miles of the location where the lookup began.
 - If the vehicle has moved farther away or the GPS fix has become stale, the response is discarded, the old mapped limit is cleared, and the next GPS update can request the current road's limit.
 - Mapped speed-limit data is informational only; always follow posted road signs and local restrictions.
+
+
+## Automatic stale-GPS display timeout
+- While GPS tracking is active, the app checks every five seconds whether its last accepted location is more than 30 seconds old.
+- When the fix expires, the displayed speed and mapped speed limit are cleared, and speed-limit/overspeed alerts are paused until a fresh usable GPS fix arrives.
+- This prevents old speed and road-limit readings from remaining displayed as current when the phone stops delivering location updates. The check runs only while GPS tracking is active and a previous fix exists.
