@@ -55,15 +55,16 @@ function installMovableMapPanels(){
  let saved={};try{saved=JSON.parse(localStorage.getItem(storageKey)||'{}')||{}}catch(e){saved={}}
  const persist=()=>{try{localStorage.setItem(storageKey,JSON.stringify(saved))}catch(e){}};
  nodes.forEach((panel,index)=>{
-  if(panel.dataset.floatReady==='1')return;
+  const existingGrip=panel.querySelector(':scope > .map-float-grip'),existingContent=panel.querySelector(':scope > .map-float-content');
+  if(panel.dataset.floatReady==='1'&&existingGrip&&existingContent)return;
   panel.dataset.floatReady='1';panel.classList.add('map-float-panel','is-movable');
   const name=panel.dataset.floatName||panel.getAttribute('aria-label')||panel.id.replace(/([A-Z])/g,' $1').replace(/Panel$/,'').replace(/([a-z])([A-Z])/g,'$1 $2');
-  const content=document.createElement('div');content.className='map-float-content';
-  while(panel.firstChild)content.appendChild(panel.firstChild);
-  const grip=document.createElement('div');grip.className='map-float-grip';
-  const label=document.createElement('span');label.className='map-float-name';label.textContent='⠿ '+name;
-  const toggle=document.createElement('button');toggle.type='button';toggle.textContent='−';toggle.setAttribute('aria-label','Collapse '+name);toggle.setAttribute('aria-expanded','true');
-  grip.append(label,toggle);panel.append(grip,content);
+  const content=existingContent||document.createElement('div');content.className='map-float-content';
+  if(!existingContent){while(panel.firstChild)content.appendChild(panel.firstChild);}
+  const grip=existingGrip||document.createElement('div');grip.className='map-float-grip';
+  let label=grip.querySelector('.map-float-name');if(!label){label=document.createElement('span');label.className='map-float-name';grip.appendChild(label)}label.textContent='⠿ MOVE · '+name;
+  let toggle=grip.querySelector('button');if(!toggle){toggle=document.createElement('button');toggle.type='button';grip.appendChild(toggle)}toggle.textContent='−';toggle.setAttribute('aria-label','Collapse '+name);toggle.setAttribute('aria-expanded','true');
+  if(!existingGrip)panel.insertBefore(grip,panel.firstChild);if(!existingContent)panel.appendChild(content);
   const state=saved[panel.id]||{};
   if(Number.isFinite(state.left)&&Number.isFinite(state.top)){panel.dataset.floatPositioned='1';panel.style.left=state.left+'px';panel.style.top=state.top+'px';panel.style.right='auto';panel.style.bottom='auto';panel.style.transform='none'}
   if(state.collapsed){panel.classList.add('is-collapsed');toggle.textContent='+';toggle.setAttribute('aria-label','Expand '+name);toggle.setAttribute('aria-expanded','false')}
