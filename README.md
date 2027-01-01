@@ -584,3 +584,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - When a panorama point is selected, the viewer displays a visible status explaining that Street View coverage cannot be confirmed from the embedded frame. It starts a 12-second wait window; if no confirmation is available, the status explains that the location may lack imagery or the preview may be slow/blocked.
 - The app does not inspect Google's cross-origin iframe or claim that an iframe load proves Street View coverage. The existing **Open in Google Maps** action is the fallback for checking the selected point directly in Google's viewer.
 - If Google Maps does not offer a panorama, close the full-screen viewer to return to the underlying 2-D or 3-D map. Closing cancels the pending status timer so an old point cannot update a later session.
+
+
+### Clear route viewpoint transition labels
+- Every selected route checkpoint now identifies itself as **route viewpoint X of N**, including whether it was selected manually or by route auto-select (the active mode remains shown in the progress footer).
+- The same numbered viewpoint label appears in the Street View preview status and request note, so the user can tell which route point the app is trying to display while moving along the route.
+- If the preview remains unconfirmed after 12 seconds, the fallback message names the exact requested viewpoint rather than showing a generic coverage warning. This is a request/status label only; it does not verify that Google imagery exists or has finished loading.
