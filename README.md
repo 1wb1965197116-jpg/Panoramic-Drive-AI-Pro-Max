@@ -1,3 +1,8 @@
+## Screen-awake driving display
+- The header includes an optional **Screen awake: ON/OFF** control. When enabled, the browser Screen Wake Lock API requests that the display remain awake while the app is visible.
+- The lock is released when the page is hidden and requested again when it becomes visible. Browser/iOS support, Low Power Mode, battery state, and system policy can still prevent or release the lock; it is not a guarantee against screen dimming.
+- The control is off by default and does not change iPhone Auto-Lock settings.
+
 ## GPS reading freshness safeguards
 - The app ignores GPS readings with missing/invalid timestamps, readings more than 5 seconds in the future, readings older than 30 seconds, and readings older than the last accepted fix. This prevents an expired or out-of-order browser location callback from moving the car marker or overwriting a newer position.
 - Ignored readings do not update route progress, speed-limit checks, traffic checks, or voice guidance. The app waits for a newer phone GPS fix when no usable fix remains.
