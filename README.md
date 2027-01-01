@@ -667,3 +667,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ### Adjustable external Street View framing
 - Panoramic Drive includes a **View width** control for the separate **Open in Google Maps** Street View link. Cycle through 60°, 80°, and 100° requested fields of view; 100° is the widest offered by this control.
 - The chosen width is used when opening the selected point in Google Maps, together with the estimated forward heading. It does not control the embedded preview iframe, which may choose its own framing, and it cannot add imagery where Street View coverage is unavailable.
+
+
+### External panoramic viewing direction
+- The **View direction** control cycles the separate **Open in Google Maps** Street View request through Forward, Right, Rear, and Left, using the route/compass forward bearing as its starting direction.
+- This is a heading adjustment for the external Google Maps link only. It does not rotate the embedded Street View iframe or change GPS route following; the user can still drag the panorama in Google's viewer to look around.
