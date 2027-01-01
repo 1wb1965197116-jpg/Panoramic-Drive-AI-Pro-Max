@@ -626,3 +626,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The currently requested route checkpoint now exposes `aria-pressed=true` on its checkpoint button; all other route checkpoint buttons expose `aria-pressed=false`.
 - Selecting a different checkpoint, automatic GPS advancement, or opening a GPS/map panorama clears the previous active checkpoint state consistently. The visual highlight and screen-reader selection state now stay aligned.
 - This indicates which viewpoint the app requested, not whether Google has confirmed imagery at that point.
+
+
+### Panoramic checkpoint strip follows the active viewpoint
+- When a route checkpoint becomes active, the horizontal checkpoint strip smoothly scrolls to keep that selected viewpoint near the centre of the visible strip.
+- Newly built route checkpoint buttons start with `aria-pressed=false` until a viewpoint is actually requested; the active request then updates the visual highlight and pressed state together.
+- This keeps the active route point easier to find on a phone with a long route and many checkpoint buttons. It does not change route geometry, GPS switching thresholds, or Street View imagery availability.
