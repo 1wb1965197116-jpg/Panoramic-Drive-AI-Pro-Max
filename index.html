@@ -232,8 +232,8 @@ for(let i=routeIndex+1;i<p.routeIndex&&i<lastRouteLine.length-1;i++)distance+=ro
 let speedMps=Number(pos.coords.speed)||0;
 let eta=speedMps>1?' · about '+Math.max(1,Math.ceil(distance/speedMps/60))+' min':'';
 if(!panoramaAutoFollow){clearPendingPanoramaCheckpoint();if(status)status.textContent='Next viewpoint: '+formatMiles(distance)+' along route'+eta+' · manual selection';return}
-let lookAheadMeters=Math.min(350,Math.max(120,speedMps*12));
-if(distance<=lookAheadMeters){
+let lookAheadMeters=Math.min(350,Math.max(120,speedMps*12)),pendingSameCheckpoint=panoramaPendingCheckpoint===next,triggerDistance=lookAheadMeters*(pendingSameCheckpoint?1.25:1);
+if(distance<=triggerDistance){
 if(panoramaPendingCheckpoint!==next){panoramaPendingCheckpoint=next;panoramaPendingSince=Date.now();panoramaPendingFixCount=1}else panoramaPendingFixCount++;
 if(panoramaPendingFixCount>=2&&Date.now()-panoramaPendingSince>=1200){let buttons=$('panoramaCheckpoints').querySelectorAll('button');clearPendingPanoramaCheckpoint();activePanoramaCheckpoint=next;openPanoramaAt(p.lat,p.lon,(formatDistanceMiles(p.miles)+' along route'),buttons[next],p.routeIndex);return}
 if(status)status.textContent='Next viewpoint: '+formatMiles(distance)+' along route'+eta+' · confirming stable GPS ('+panoramaPendingFixCount+' fixes)';
