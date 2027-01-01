@@ -689,3 +689,7 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The panoramic screen displays the phone's reported GPS accuracy in feet and the age of the last accepted location fix.
 - It labels a fix usable only when it meets the app's existing GPS validity rules (accuracy no worse than 100 metres and age no more than 30 seconds). Weak or stale readings are labelled and are not presented as a reliable current position.
 - Accuracy is the phone/browser's reported estimate, not a guarantee of the vehicle's exact position or Street View imagery alignment.
+
+## Keyboard access for Panoramic Drive
+- Press **Escape** while the full-screen panoramic view is open to close it.
+- Closing the panorama returns keyboard focus to the **Panoramic Drive** launcher, so keyboard and assistive-technology users can continue from the control that opened it.
