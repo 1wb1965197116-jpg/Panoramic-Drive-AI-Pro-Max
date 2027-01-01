@@ -537,3 +537,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ## Wider panoramic launch view
 - The **Open in Google Maps** Street View link now requests a 100° field of view, widening the external panorama view so more of the roadway and roadside can fit on screen where Google's viewer supports the setting.
 - This changes only the requested external Street View camera framing. It does not create live video, change the embedded preview's camera, or guarantee imagery coverage.
+
+
+## Refresh panorama at the current GPS position
+- The full-screen Panoramic Drive header includes **My GPS location**. Tap it to reload the embedded Street View request at the latest reliable phone GPS fix without closing the panorama viewer.
+- If GPS is unavailable or stale, the control asks the user to wait for a fresh fix; it starts GPS tracking if tracking has not already been started. It does not pretend an old location is current.
+- Refreshing the current GPS panorama resets the manual checkpoint selection so the next route checkpoint can be selected automatically when Auto-select is enabled and the vehicle approaches it.
