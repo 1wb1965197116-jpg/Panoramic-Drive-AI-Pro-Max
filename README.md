@@ -553,3 +553,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The full-screen Panoramic Drive header includes **My GPS location**. Tap it to reload the embedded Street View request at the latest reliable phone GPS fix without closing the panorama viewer.
 - If GPS is unavailable or stale, the control asks the user to wait for a fresh fix; it starts GPS tracking if tracking has not already been started. It does not pretend an old location is current.
 - Refreshing the current GPS panorama resets the manual checkpoint selection so the next route checkpoint can be selected automatically when Auto-select is enabled and the vehicle approaches it.
+
+### Adaptive Panoramic Drive checkpoint timing
+- While route auto-select is enabled, the next Street View checkpoint is requested when the vehicle is within a speed-aware look-ahead distance: at least 120 metres, approximately 12 seconds of reported GPS speed when moving, and capped at 350 metres.
+- This gives the external panorama request more time to load at road speed and reduces the chance of passing a checkpoint before it is selected. It does not make Street View live or guarantee that a panorama exists at every checkpoint.
+- Manual checkpoint selection and the Auto-select ON/OFF control remain available. The trigger uses the current reliable GPS fix and only runs while Panoramic Drive is open.
