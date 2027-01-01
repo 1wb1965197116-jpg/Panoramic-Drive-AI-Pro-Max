@@ -480,3 +480,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - While GPS tracking is active, the app checks every five seconds whether its last accepted location is more than 30 seconds old.
 - When the fix expires, the displayed speed and mapped speed limit are cleared, and speed-limit/overspeed alerts are paused until a fresh usable GPS fix arrives.
 - This prevents old speed and road-limit readings from remaining displayed as current when the phone stops delivering location updates. The check runs only while GPS tracking is active and a previous fix exists.
+
+
+## Route-response freshness safeguards
+- Live traffic flow, traffic incidents, road-hazard checks, and route-weather forecasts capture a fingerprint of the active trip when each request begins.
+- If the destination or ordered route stops change before a response finishes, the old response is discarded instead of being displayed as if it applied to the new route.
+- This guards against delayed network responses from a previous trip contaminating the current route's traffic, hazard, or weather information.
