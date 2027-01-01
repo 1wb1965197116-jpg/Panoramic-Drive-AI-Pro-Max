@@ -558,3 +558,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - While route auto-select is enabled, the next Street View checkpoint is requested when the vehicle is within a speed-aware look-ahead distance: at least 120 metres, approximately 12 seconds of reported GPS speed when moving, and capped at 350 metres.
 - This gives the external panorama request more time to load at road speed and reduces the chance of passing a checkpoint before it is selected. It does not make Street View live or guarantee that a panorama exists at every checkpoint.
 - Manual checkpoint selection and the Auto-select ON/OFF control remain available. The trigger uses the current reliable GPS fix and only runs while Panoramic Drive is open.
+
+### Live next-viewpoint progress in Panoramic Drive
+- When a route is calculated, the full-screen panorama footer shows the next route viewpoint's distance from the current GPS position, using the selected miles/feet or kilometres/metres setting.
+- When the phone reports a moving GPS speed, the footer also shows an approximate time to that viewpoint. This is a rough estimate, not a navigation ETA.
+- Progress remains visible when Auto-select is OFF; the mode label makes it clear whether the app will switch viewpoints automatically or wait for manual selection.
+- If no route is available or GPS is not fresh, the footer explains what is missing instead of displaying stale distance information.
