@@ -608,3 +608,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The full-screen Street View header now includes **Hold view: ON/OFF**. Turn it ON to keep the current panorama in place while inspecting the image; route auto-select will not request another checkpoint while the hold is active.
 - Turn Hold view OFF to allow the normal GPS-stabilized automatic viewpoint selection to resume. The separate Auto-select control still governs whether route checkpoints can switch automatically at all.
 - The hold resets when a new Panoramic Drive session opens or the viewer closes. It does not stop GPS tracking, pause route progress, or create continuous/live imagery.
+
+
+### One-tap previous and next route viewpoints
+- Panoramic Drive now has **Previous** and **Next** controls beside Auto-select, so the user can step through the route's panorama checkpoints without scrolling the checkpoint strip.
+- Each action requests the chosen checkpoint, updates the active highlight, and advances the route progress reference. The controls stay disabled when no route checkpoints exist.
+- At the first or last checkpoint, stepping stays at that endpoint; it does not wrap around to the opposite end. Automatic switching and Hold view continue to work independently.
