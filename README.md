@@ -596,3 +596,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Automatic route viewpoint changes now require the same upcoming checkpoint to remain inside the speed-aware look-ahead distance for at least two accepted GPS updates and 1.2 seconds before switching the Street View request.
 - If the candidate changes, the vehicle moves outside the trigger distance, GPS becomes unusable, the vehicle appears off route, or Auto-select is turned off, the pending confirmation is cleared. Manually choosing a checkpoint, refreshing at GPS, opening a new panorama session, and closing the viewer also reset the pending confirmation.
 - This short confirmation step reduces viewpoint jumps caused by a single noisy GPS fix. It can add a brief delay before requesting the next panorama, and it does not improve GPS accuracy or guarantee Street View coverage.
+
+
+### Panoramic checkpoint trigger hysteresis
+- After an upcoming viewpoint first enters its normal speed-aware trigger distance, the app allows that same pending viewpoint a 25% wider confirmation band while the two-fix/1.2-second GPS stability check is underway.
+- This small hysteresis band helps prevent the confirmation from repeatedly resetting when GPS distance fluctuates around the trigger boundary. A different candidate, an off-route fix, unreliable GPS, or turning Auto-select off still cancels the pending switch.
+- The 25% band applies only to an already-pending checkpoint; it does not widen the initial trigger for a new viewpoint. The feature remains an approximate GPS aid, not proof of road position or Street View availability.
