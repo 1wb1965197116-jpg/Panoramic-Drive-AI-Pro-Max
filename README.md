@@ -517,7 +517,7 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ## Full-screen Panoramic Drive mode
 - The Panoramic Drive button opens the 360° Street View viewer as a full-screen, edge-to-edge experience, with the map hidden underneath and a dedicated close control.
 - The viewer requests Google Street View at the current usable GPS location, or the selected/map point when GPS is not available. Users can rotate the panorama to inspect the road ahead and either side where imagery exists.
-- For a calculated route, panorama checkpoints are sampled at roughly half-mile intervals (with a cap for long routes). Auto-select switches to the next checkpoint when the vehicle is within about 120 metres, rather than 450 metres.
+- For a calculated route, panorama checkpoints are sampled at roughly quarter-mile intervals (about 1,320 feet, with a cap of 80 checkpoints for long routes). Auto-select switches to the next checkpoint when the vehicle is within about 120 metres, rather than 450 metres.
 - This is still discrete Street View imagery, not continuous live 360° video or a guaranteed real-time camera feed. Google coverage and embedded-view availability vary by road; a blank viewer may require opening the point in Google Maps.
 
 
@@ -532,3 +532,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Route panorama checkpoints are now sampled at roughly quarter-mile intervals (about 1,320 feet) rather than half-mile intervals, with a cap of 80 checkpoints for long routes.
 - Each checkpoint button exposes its approximate distance from the route start and its estimated forward compass direction in the button's accessible label/title.
 - The panorama status line reports the estimated cardinal direction and degree bearing. The direction is a route/compass estimate, not a guarantee of Street View camera alignment or imagery availability.
+
+
+## Wider panoramic launch view
+- The **Open in Google Maps** Street View link now requests a 100° field of view, widening the external panorama view so more of the roadway and roadside can fit on screen where Google's viewer supports the setting.
+- This changes only the requested external Street View camera framing. It does not create live video, change the embedded preview's camera, or guarantee imagery coverage.
