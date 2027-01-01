@@ -505,3 +505,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Before applying a route response, the app confirms the selected destination and ordered intermediate stops still match the request.
 - The app also requires a fresh usable GPS fix and discards a response if the vehicle has moved more than 0.25 miles from the captured route origin while the service was responding.
 - When a response expires, the app asks for a new calculation instead of drawing a route based on an outdated starting point. This protects the preview; the external navigation app remains responsible for turn-by-turn guidance.
+
+
+## Nearby place-search response ordering
+- Every place/business search receives a request version. Starting a newer search makes any earlier search obsolete.
+- The app checks that version after resolving the search center and after each network response, including the fallback address search.
+- An older or delayed result cannot replace the current search results, and an older request error cannot erase a newer successful search.
+- This protects result ordering when the user quickly changes the search phrase or category; it does not guarantee that every business is present in OpenStreetMap.
