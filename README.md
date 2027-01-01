@@ -649,3 +649,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - When focus is on a route checkpoint button, Left/Right Arrow moves focus to the previous/next checkpoint without changing the selected panorama.
 - Home and End move focus to the first and last checkpoint. Enter or Space uses the focused native button to request that viewpoint.
 - Focus movement stops at the first/last checkpoint and does not wrap. Touch scrolling and the Previous/Next controls continue to work independently.
+
+
+### Visible and in-view keyboard focus for panoramic checkpoints
+- Keyboard-focused route checkpoint buttons now receive a high-contrast focus outline so the current focus is easy to distinguish from the selected panorama.
+- Moving focus with the arrow keys scrolls the target checkpoint into view, centred horizontally where possible. It does not activate the checkpoint; Enter or Space still performs that action.
+- Focus scrolling honours `prefers-reduced-motion`, using an immediate scroll when the device requests reduced motion.
