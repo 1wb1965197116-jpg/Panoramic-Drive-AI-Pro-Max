@@ -564,3 +564,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - When the phone reports a moving GPS speed, the footer also shows an approximate time to that viewpoint. This is a rough estimate, not a navigation ETA.
 - Progress remains visible when Auto-select is OFF; the mode label makes it clear whether the app will switch viewpoints automatically or wait for manual selection.
 - If no route is available or GPS is not fresh, the footer explains what is missing instead of displaying stale distance information.
+
+
+### Route-following Panoramic Drive distance and off-route protection
+- The next-viewpoint distance now follows the planned route geometry from the nearest route point to the next panorama checkpoint, instead of measuring a straight line that can cut across bends.
+- The progress footer labels this as distance along the route; its approximate minutes remain based on the phone's reported GPS speed and are not a navigation ETA.
+- If the nearest route point is more than a GPS-accuracy-adjusted 250–500 metres from the phone, the footer reports that the vehicle appears off the planned route and automatic viewpoint switching pauses. Users can still select a checkpoint manually.
+- This is a conservative visual safeguard, not proof of road position; GPS accuracy and route geometry vary.
