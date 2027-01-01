@@ -578,3 +578,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - When reliable movement heading is available, or a fresh compass heading is available, route-segment direction is used as a tie-breaker when nearby segments are similarly close. This can help distinguish parallel or crossing route segments; it cannot guarantee the correct road in every complex interchange.
 - The accepted route position does not move backward along the route during the same panorama session. Manually selecting a checkpoint advances the progress reference, and recalculating a route while the panorama is open rebuilds its checkpoints.
 - Automatic checkpoint switching remains paused when the GPS position is too far from the planned route. GPS and map matching are approximate and must not be used as a substitute for watching the road or following navigation instructions.
+
+
+### Street View coverage fallback and honest preview status
+- When a panorama point is selected, the viewer displays a visible status explaining that Street View coverage cannot be confirmed from the embedded frame. It starts a 12-second wait window; if no confirmation is available, the status explains that the location may lack imagery or the preview may be slow/blocked.
+- The app does not inspect Google's cross-origin iframe or claim that an iframe load proves Street View coverage. The existing **Open in Google Maps** action is the fallback for checking the selected point directly in Google's viewer.
+- If Google Maps does not offer a panorama, close the full-screen viewer to return to the underlying 2-D or 3-D map. Closing cancels the pending status timer so an old point cannot update a later session.
