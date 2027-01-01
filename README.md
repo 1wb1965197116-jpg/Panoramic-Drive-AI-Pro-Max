@@ -491,3 +491,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ## Immediate GPS-error display protection
 - If the browser reports a GPS watch error (permission denied, location unavailable, or timeout), the app immediately clears displayed speed and mapped speed limit and pauses overspeed alerts.
 - The app waits for a fresh accepted GPS fix before restoring speed and road-limit information. A permission-denied error also stops the active location watch.
+
+
+## Speed-limit lookup cancellation after GPS loss
+- Every mapped speed-limit lookup receives a request version. A GPS watch error or stale-GPS timeout invalidates any in-flight lookup immediately.
+- A delayed Overpass response from before GPS loss cannot restore an old road's speed limit or overspeed alert after location has become unavailable.
+- The lookup control is re-enabled while GPS reacquires; an older request cannot clear the busy state or disable a newer lookup when it eventually finishes.
+- A new lookup can proceed after a fresh usable GPS fix arrives. Mapped speed limits remain informational; follow posted signs.
