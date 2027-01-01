@@ -498,3 +498,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - A delayed Overpass response from before GPS loss cannot restore an old road's speed limit or overspeed alert after location has become unavailable.
 - The lookup control is re-enabled while GPS reacquires; an older request cannot clear the busy state or disable a newer lookup when it eventually finishes.
 - A new lookup can proceed after a fresh usable GPS fix arrives. Mapped speed limits remain informational; follow posted signs.
+
+
+## Route calculation freshness protection
+- Each road-route calculation receives a request version. If a newer route calculation starts, an older response cannot replace it or overwrite its status.
+- Before applying a route response, the app confirms the selected destination and ordered intermediate stops still match the request.
+- The app also requires a fresh usable GPS fix and discards a response if the vehicle has moved more than 0.25 miles from the captured route origin while the service was responding.
+- When a response expires, the app asks for a new calculation instead of drawing a route based on an outdated starting point. This protects the preview; the external navigation app remains responsible for turn-by-turn guidance.
