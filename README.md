@@ -590,3 +590,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Every selected route checkpoint now identifies itself as **route viewpoint X of N**, including whether it was selected manually or by route auto-select (the active mode remains shown in the progress footer).
 - The same numbered viewpoint label appears in the Street View preview status and request note, so the user can tell which route point the app is trying to display while moving along the route.
 - If the preview remains unconfirmed after 12 seconds, the fallback message names the exact requested viewpoint rather than showing a generic coverage warning. This is a request/status label only; it does not verify that Google imagery exists or has finished loading.
+
+
+### Stable Panoramic Drive checkpoint switching
+- Automatic route viewpoint changes now require the same upcoming checkpoint to remain inside the speed-aware look-ahead distance for at least two accepted GPS updates and 1.2 seconds before switching the Street View request.
+- If the candidate changes, the vehicle moves outside the trigger distance, GPS becomes unusable, the vehicle appears off route, or Auto-select is turned off, the pending confirmation is cleared. Manually choosing a checkpoint, refreshing at GPS, opening a new panorama session, and closing the viewer also reset the pending confirmation.
+- This short confirmation step reduces viewpoint jumps caused by a single noisy GPS fix. It can add a brief delay before requesting the next panorama, and it does not improve GPS accuracy or guarantee Street View coverage.
