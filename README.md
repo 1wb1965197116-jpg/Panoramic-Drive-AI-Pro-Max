@@ -519,3 +519,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The viewer requests Google Street View at the current usable GPS location, or the selected/map point when GPS is not available. Users can rotate the panorama to inspect the road ahead and either side where imagery exists.
 - For a calculated route, panorama checkpoints are sampled at roughly half-mile intervals (with a cap for long routes). Auto-select switches to the next checkpoint when the vehicle is within about 120 metres, rather than 450 metres.
 - This is still discrete Street View imagery, not continuous live 360° video or a guaranteed real-time camera feed. Google coverage and embedded-view availability vary by road; a blank viewer may require opening the point in Google Maps.
+
+
+## Panoramic Street View forward-heading link
+- The **Open in Google Maps** action now builds Google's documented Street View Maps URL with a requested camera heading, level pitch, and 80° field of view. This uses the public Maps URL format and does not require a Google Maps API key.
+- For a selected route checkpoint, the heading is calculated from that checkpoint toward the next route geometry point. For a live GPS point on a calculated route, the app estimates the forward route segment; otherwise it uses a fresh compass reading, a fresh moving GPS course, or the last known drive heading when available.
+- The embedded Street View preview remains the existing lightweight embed and may choose its own initial orientation. The heading is applied to the separate **Open in Google Maps** action; it does not continuously rotate or control the embedded iframe camera.
+- Street View imagery still depends on Google's captured panorama coverage. It is not live video, continuous road footage, or a safety-certified driving camera.
