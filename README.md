@@ -662,3 +662,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Browsers that support the `beforeinstallprompt` event can display their native install prompt from the same button. Other browsers receive browser-specific general guidance.
 - The app reports when it is already running in standalone display mode or when the browser reports a successful installation.
 - This installs the current web app shell; it does not install offline map tiles, offline Street View imagery, or native turn-by-turn navigation. Internet access is still needed for live map and imagery services.
+
+
+### Adjustable external Street View framing
+- Panoramic Drive includes a **View width** control for the separate **Open in Google Maps** Street View link. Cycle through 60°, 80°, and 100° requested fields of view; 100° is the widest offered by this control.
+- The chosen width is used when opening the selected point in Google Maps, together with the estimated forward heading. It does not control the embedded preview iframe, which may choose its own framing, and it cannot add imagery where Street View coverage is unavailable.
