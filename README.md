@@ -655,3 +655,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Keyboard-focused route checkpoint buttons now receive a high-contrast focus outline so the current focus is easy to distinguish from the selected panorama.
 - Moving focus with the arrow keys scrolls the target checkpoint into view, centred horizontally where possible. It does not activate the checkpoint; Enter or Space still performs that action.
 - Focus scrolling honours `prefers-reduced-motion`, using an immediate scroll when the device requests reduced motion.
+
+
+### Add Panoramic Drive to a device Home Screen
+- The sidebar includes an Install / Add to Home Screen guide. On iPhone it directs users to open the site in Safari, use Share, choose Add to Home Screen, and confirm Add.
+- Browsers that support the `beforeinstallprompt` event can display their native install prompt from the same button. Other browsers receive browser-specific general guidance.
+- The app reports when it is already running in standalone display mode or when the browser reports a successful installation.
+- This installs the current web app shell; it does not install offline map tiles, offline Street View imagery, or native turn-by-turn navigation. Internet access is still needed for live map and imagery services.
