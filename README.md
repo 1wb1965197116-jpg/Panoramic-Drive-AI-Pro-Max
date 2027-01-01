@@ -637,3 +637,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ### Accessible current panoramic route step
 - The selected/requested panorama checkpoint exposes `aria-current="step"` on the active checkpoint button. When another checkpoint becomes active, the previous marker is removed.
 - This complements the existing pressed state and visual highlight so assistive technology can identify the current route step. It represents the app's selected viewpoint request, not confirmed Street View imagery.
+
+
+### Panoramic checkpoint scrolling and motion accessibility
+- When a route viewpoint is selected, the checkpoint strip scrolls the active button toward the centre of the visible strip.
+- The scrolling behavior respects the device/browser `prefers-reduced-motion` setting: reduced-motion users get an immediate position change rather than an animated scroll; other users keep the smooth animation.
+- This preference affects only the checkpoint-strip scroll animation. It does not change GPS tracking, route progress, or panorama requests.
