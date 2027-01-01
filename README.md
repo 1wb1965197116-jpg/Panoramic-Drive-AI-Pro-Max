@@ -620,3 +620,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Previous and Next now disable themselves at the first and last selected route viewpoints, respectively, and expose matching accessibility labels.
 - The controls refresh after manual selection, automatic GPS checkpoint switching, and route checkpoint rebuilds. If a route is cleared, both controls disable instead of retaining stale availability from the previous route.
 - The Next control remains available before a manual checkpoint is selected when a route exists, allowing the first tap to open the route start viewpoint; Previous stays disabled until there is an earlier viewpoint.
+
+
+### Accessible active panoramic viewpoint
+- The currently requested route checkpoint now exposes `aria-pressed=true` on its checkpoint button; all other route checkpoint buttons expose `aria-pressed=false`.
+- Selecting a different checkpoint, automatic GPS advancement, or opening a GPS/map panorama clears the previous active checkpoint state consistently. The visual highlight and screen-reader selection state now stay aligned.
+- This indicates which viewpoint the app requested, not whether Google has confirmed imagery at that point.
