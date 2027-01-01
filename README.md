@@ -512,3 +512,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The app checks that version after resolving the search center and after each network response, including the fallback address search.
 - An older or delayed result cannot replace the current search results, and an older request error cannot erase a newer successful search.
 - This protects result ordering when the user quickly changes the search phrase or category; it does not guarantee that every business is present in OpenStreetMap.
+
+
+## Full-screen Panoramic Drive mode
+- The Panoramic Drive button opens the 360° Street View viewer as a full-screen, edge-to-edge experience, with the map hidden underneath and a dedicated close control.
+- The viewer requests Google Street View at the current usable GPS location, or the selected/map point when GPS is not available. Users can rotate the panorama to inspect the road ahead and either side where imagery exists.
+- For a calculated route, panorama checkpoints are sampled at roughly half-mile intervals (with a cap for long routes). Auto-select switches to the next checkpoint when the vehicle is within about 120 metres, rather than 450 metres.
+- This is still discrete Street View imagery, not continuous live 360° video or a guaranteed real-time camera feed. Google coverage and embedded-view availability vary by road; a blank viewer may require opening the point in Google Maps.
