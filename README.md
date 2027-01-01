@@ -1,3 +1,8 @@
+## Panoramic Drive GPS handoff
+- Opening Panoramic Drive starts high-accuracy browser GPS if no fresh reliable fix is available. A temporary map-center or selected-destination Street View request is shown while GPS loads.
+- When a valid fix arrives, the panorama request automatically moves to the phone's current coordinates. The My GPS location control can request a refresh at any time.
+- GPS acquisition still depends on HTTPS, user permission, device settings, signal quality and browser availability.
+
 ## Screen-awake driving display
 - The header includes an optional **Screen awake: ON/OFF** control. When enabled, the browser Screen Wake Lock API requests that the display remain awake while the app is visible.
 - The lock is released when the page is hidden and requested again when it becomes visible. Browser/iOS support, Low Power Mode, battery state, and system policy can still prevent or release the lock; it is not a guarantee against screen dimming.
