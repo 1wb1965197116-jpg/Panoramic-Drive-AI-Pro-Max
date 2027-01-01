@@ -526,3 +526,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - For a selected route checkpoint, the heading is calculated from that checkpoint toward the next route geometry point. For a live GPS point on a calculated route, the app estimates the forward route segment; otherwise it uses a fresh compass reading, a fresh moving GPS course, or the last known drive heading when available.
 - The embedded Street View preview remains the existing lightweight embed and may choose its own initial orientation. The heading is applied to the separate **Open in Google Maps** action; it does not continuously rotate or control the embedded iframe camera.
 - Street View imagery still depends on Google's captured panorama coverage. It is not live video, continuous road footage, or a safety-certified driving camera.
+
+
+## Closer Panoramic Drive route checkpoints
+- Route panorama checkpoints are now sampled at roughly quarter-mile intervals (about 1,320 feet) rather than half-mile intervals, with a cap of 80 checkpoints for long routes.
+- Each checkpoint button exposes its approximate distance from the route start and its estimated forward compass direction in the button's accessible label/title.
+- The panorama status line reports the estimated cardinal direction and degree bearing. The direction is a route/compass estimate, not a guarantee of Street View camera alignment or imagery availability.
