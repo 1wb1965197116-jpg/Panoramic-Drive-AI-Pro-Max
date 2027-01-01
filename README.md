@@ -486,3 +486,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Live traffic flow, traffic incidents, road-hazard checks, and route-weather forecasts capture a fingerprint of the active trip when each request begins.
 - If the destination or ordered route stops change before a response finishes, the old response is discarded instead of being displayed as if it applied to the new route.
 - This guards against delayed network responses from a previous trip contaminating the current route's traffic, hazard, or weather information.
+
+
+## Immediate GPS-error display protection
+- If the browser reports a GPS watch error (permission denied, location unavailable, or timeout), the app immediately clears displayed speed and mapped speed limit and pauses overspeed alerts.
+- The app waits for a fresh accepted GPS fix before restoring speed and road-limit information. A permission-denied error also stops the active location watch.
