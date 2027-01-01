@@ -678,3 +678,8 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The Network status distinguishes a reported online connection from offline mode. Offline mode explains that only the cached app shell may be available; external map tiles, Street View imagery, routing, search and live data still require network access.
 - If Panoramic Drive is open when the device goes offline, its coverage status explains that imagery cannot be fetched. When connectivity returns, the status clears the offline notice but does not claim that Street View coverage exists.
 - This is an honest connectivity indicator, not a full offline map download or offline navigation feature. Browser network status can report a connection even when an individual provider is unreachable.
+
+
+## Retry a panoramic preview
+- Panoramic Drive includes a **Retry preview** control to reload the currently selected Street View point if the embedded preview is blank or stalled.
+- Retry keeps the same selected GPS point or route checkpoint; it does not create imagery where Google Street View coverage is unavailable. **Open in Google Maps** remains the fallback for checking coverage outside the embedded preview.
