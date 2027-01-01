@@ -643,3 +643,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - When a route viewpoint is selected, the checkpoint strip scrolls the active button toward the centre of the visible strip.
 - The scrolling behavior respects the device/browser `prefers-reduced-motion` setting: reduced-motion users get an immediate position change rather than an animated scroll; other users keep the smooth animation.
 - This preference affects only the checkpoint-strip scroll animation. It does not change GPS tracking, route progress, or panorama requests.
+
+
+### Keyboard navigation for panoramic route checkpoints
+- When focus is on a route checkpoint button, Left/Right Arrow moves focus to the previous/next checkpoint without changing the selected panorama.
+- Home and End move focus to the first and last checkpoint. Enter or Space uses the focused native button to request that viewpoint.
+- Focus movement stops at the first/last checkpoint and does not wrap. Touch scrolling and the Previous/Next controls continue to work independently.
