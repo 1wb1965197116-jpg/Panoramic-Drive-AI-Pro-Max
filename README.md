@@ -468,3 +468,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ## GPS coordinate validation
 - GPS callbacks with missing, non-numeric, or out-of-range latitude/longitude are discarded before the app updates its current position, map marker, speed display, route progress, or driving view.
 - A malformed reading does not overwrite the last accepted position. The app reports the invalid reading when it does not have a usable recent fix.
+
+
+## Speed-limit lookup freshness
+- A mapped speed-limit response is applied only if the phone still has a usable, fresh GPS fix and the vehicle remains within 0.12 miles of the location where the lookup began.
+- If the vehicle has moved farther away or the GPS fix has become stale, the response is discarded, the old mapped limit is cleared, and the next GPS update can request the current road's limit.
+- Mapped speed-limit data is informational only; always follow posted road signs and local restrictions.
