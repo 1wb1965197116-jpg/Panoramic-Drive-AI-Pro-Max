@@ -683,3 +683,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ## Retry a panoramic preview
 - Panoramic Drive includes a **Retry preview** control to reload the currently selected Street View point if the embedded preview is blank or stalled.
 - Retry keeps the same selected GPS point or route checkpoint; it does not create imagery where Google Street View coverage is unavailable. **Open in Google Maps** remains the fallback for checking coverage outside the embedded preview.
+
+
+## GPS quality in Panoramic Drive
+- The panoramic screen displays the phone's reported GPS accuracy in feet and the age of the last accepted location fix.
+- It labels a fix usable only when it meets the app's existing GPS validity rules (accuracy no worse than 100 metres and age no more than 30 seconds). Weak or stale readings are labelled and are not presented as a reliable current position.
+- Accuracy is the phone/browser's reported estimate, not a guarantee of the vehicle's exact position or Street View imagery alignment.
