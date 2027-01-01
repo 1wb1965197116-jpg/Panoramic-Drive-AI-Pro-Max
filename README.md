@@ -672,3 +672,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 ### External panoramic viewing direction
 - The **View direction** control cycles the separate **Open in Google Maps** Street View request through Forward, Right, Rear, and Left, using the route/compass forward bearing as its starting direction.
 - This is a heading adjustment for the external Google Maps link only. It does not rotate the embedded Street View iframe or change GPS route following; the user can still drag the panorama in Google's viewer to look around.
+
+
+## Offline connection awareness
+- The Network status distinguishes a reported online connection from offline mode. Offline mode explains that only the cached app shell may be available; external map tiles, Street View imagery, routing, search and live data still require network access.
+- If Panoramic Drive is open when the device goes offline, its coverage status explains that imagery cannot be fetched. When connectivity returns, the status clears the offline notice but does not claim that Street View coverage exists.
+- This is an honest connectivity indicator, not a full offline map download or offline navigation feature. Browser network status can report a connection even when an individual provider is unreachable.
