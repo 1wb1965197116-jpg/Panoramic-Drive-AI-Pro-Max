@@ -571,3 +571,10 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - The progress footer labels this as distance along the route; its approximate minutes remain based on the phone's reported GPS speed and are not a navigation ETA.
 - If the nearest route point is more than a GPS-accuracy-adjusted 250–500 metres from the phone, the footer reports that the vehicle appears off the planned route and automatic viewpoint switching pauses. Users can still select a checkpoint manually.
 - This is a conservative visual safeguard, not proof of road position; GPS accuracy and route geometry vary.
+
+
+### Panoramic route matching at bends and intersections
+- Panoramic progress now projects the GPS point onto the route line segments instead of choosing only the nearest route vertex. This gives a more accurate position and remaining route distance between geometry points.
+- When reliable movement heading is available, or a fresh compass heading is available, route-segment direction is used as a tie-breaker when nearby segments are similarly close. This can help distinguish parallel or crossing route segments; it cannot guarantee the correct road in every complex interchange.
+- The accepted route position does not move backward along the route during the same panorama session. Manually selecting a checkpoint advances the progress reference, and recalculating a route while the panorama is open rebuilds its checkpoints.
+- Automatic checkpoint switching remains paused when the GPS position is too far from the planned route. GPS and map matching are approximate and must not be used as a substitute for watching the road or following navigation instructions.
