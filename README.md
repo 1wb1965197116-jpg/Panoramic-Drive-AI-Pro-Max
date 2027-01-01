@@ -614,3 +614,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - Panoramic Drive now has **Previous** and **Next** controls beside Auto-select, so the user can step through the route's panorama checkpoints without scrolling the checkpoint strip.
 - Each action requests the chosen checkpoint, updates the active highlight, and advances the route progress reference. The controls stay disabled when no route checkpoints exist.
 - At the first or last checkpoint, stepping stays at that endpoint; it does not wrap around to the opposite end. Automatic switching and Hold view continue to work independently.
+
+
+### Panoramic viewpoint step-control state
+- Previous and Next now disable themselves at the first and last selected route viewpoints, respectively, and expose matching accessibility labels.
+- The controls refresh after manual selection, automatic GPS checkpoint switching, and route checkpoint rebuilds. If a route is cleared, both controls disable instead of retaining stale availability from the previous route.
+- The Next control remains available before a manual checkpoint is selected when a route exists, allowing the first tap to open the route start viewpoint; Previous stays disabled until there is an earlier viewpoint.
