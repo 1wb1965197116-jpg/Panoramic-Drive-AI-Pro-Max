@@ -602,3 +602,9 @@ Severe-weather and dangerous-condition avoidance:** the **Avoid routes through s
 - After an upcoming viewpoint first enters its normal speed-aware trigger distance, the app allows that same pending viewpoint a 25% wider confirmation band while the two-fix/1.2-second GPS stability check is underway.
 - This small hysteresis band helps prevent the confirmation from repeatedly resetting when GPS distance fluctuates around the trigger boundary. A different candidate, an off-route fix, unreliable GPS, or turning Auto-select off still cancels the pending switch.
 - The 25% band applies only to an already-pending checkpoint; it does not widen the initial trigger for a new viewpoint. The feature remains an approximate GPS aid, not proof of road position or Street View availability.
+
+
+### Manual Panoramic Drive viewpoint hold
+- The full-screen Street View header now includes **Hold view: ON/OFF**. Turn it ON to keep the current panorama in place while inspecting the image; route auto-select will not request another checkpoint while the hold is active.
+- Turn Hold view OFF to allow the normal GPS-stabilized automatic viewpoint selection to resume. The separate Auto-select control still governs whether route checkpoints can switch automatically at all.
+- The hold resets when a new Panoramic Drive session opens or the viewer closes. It does not stop GPS tracking, pause route progress, or create continuous/live imagery.
